@@ -93,3 +93,19 @@ Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son vers
 - Sin frameworks ni dependencias: lo que hay en el repo es todo lo que se sirve.
 - Ninguna métrica que no salga de un archivo versionado.
 - Español e inglés siempre a la par.
+
+
+## Work Hub · Data Ops
+
+8 dashboards interactivos estilo Power BI en un solo sistema: https://globalstore-riesgo-envio.netlify.app
+
+- Global Store: https://globalstore-riesgo-envio.netlify.app/globalstore/
+- Energía-clima ES: https://globalstore-riesgo-envio.netlify.app/energia-clima-es/
+- Churn Telco: https://globalstore-riesgo-envio.netlify.app/churn-telco/
+- Olist: https://globalstore-riesgo-envio.netlify.app/olist/
+- AdTech: https://globalstore-riesgo-envio.netlify.app/adtech-fraude/
+- Data Mesh Logística: https://globalstore-riesgo-envio.netlify.app/data-mesh-logistica/
+- Query templates: https://globalstore-riesgo-envio.netlify.app/query-templates/
+- Mi stack: https://globalstore-riesgo-envio.netlify.app/mi-stack/
+
+Microsoft Fabric DP-600 · Analytics Engineer · zalazarn046@gmail.com
