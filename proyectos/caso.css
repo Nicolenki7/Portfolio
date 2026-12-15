@@ -61,3 +61,19 @@ body::after{
 }
 @keyframes starsDrift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-150px,100px,0)}}
 @keyframes starsGlow{from{opacity:.55}to{opacity:.95}}
+
+/* ---------- pie Work Hub integrado ---------- */
+.hub-foot{
+  max-width:920px;margin:56px auto 0;padding:18px 22px 30px;
+  border-top:1px solid rgba(0,242,255,.18);
+  font-family:'JetBrains Mono',monospace;font-size:.78rem;line-height:1.9;opacity:.85;
+}
+.hub-foot a{color:var(--accent-color);text-decoration:none;border-bottom:1px dotted rgba(0,242,255,.45)}
+.hub-foot a:hover{border-bottom-style:solid}
+
+/* ---------- tablas en móvil: scroll interno, sin desbordar la página ---------- */
+@media (max-width:700px){
+  table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .container,.content-section{max-width:100%}
+  img,svg,iframe{max-width:100%}
+}
