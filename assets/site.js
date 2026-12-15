@@ -5,29 +5,6 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
-  /* ---------- 0. correctivos de contenido ---------- */
-  /* El contador de repos públicos cambia con el tiempo (15 -> 22). Se corrige en
-     los diccionarios antes de que i18n.js los aplique, así el arreglo sobrevive
-     al botón ES/EN. Cuando el HTML y los diccionarios del repo estén al día, esto
-     no encontrará nada que cambiar. */
-  if (window.I18N) {
-    ["es", "en"].forEach(function (lang) {
-      var d = window.I18N[lang];
-      if (!d || typeof d["hero.lead"] !== "string") return;
-      d["hero.lead"] = d["hero.lead"]
-        .replace("15 repositorios", "22 repositorios")
-        .replace("15 public repositories", "22 public repositories");
-    });
-    /* i18n.js corre antes (los dos van con defer) y ya escribió el texto viejo
-       en el DOM, así que aquí se corrige también lo que está en pantalla. */
-    var lead = $(".hero__lead");
-    if (lead) {
-      lead.innerHTML = lead.innerHTML
-        .replace(/15 repositorios/g, "22 repositorios")
-        .replace(/15 public repositories/g, "22 public repositories");
-    }
-  }
-
   /* ---------- 1. barra de progreso + nav ---------- */
   var bar = $("#progress"), nav = $(".nav");
   function onScroll() {
@@ -136,8 +113,8 @@
   }
   /* Recuento de credenciales: 15 + DP-600 = 16, en los dos idiomas. */
   var SUB16 = {
-    es: "Dieciséis credenciales, más la formación en curso y dos diplomas de 2026. Clic en una credencial para ampliarla.",
-    en: "Sixteen credentials, plus current studies and two 2026 diplomas. Click a credential to enlarge it."
+    es: "Credenciales destacadas: DP-600, AI-900 y Google Data Analytics, dentro de dieciséis credenciales, más la formación en curso y dos diplomas de 2026. Clic en una credencial para ampliarla.",
+    en: "Featured credentials: DP-600, AI-900 and Google Data Analytics, among sixteen credentials, plus current studies and two 2026 diplomas. Click a credential to enlarge it."
   };
   if (window.I18N) {
     Object.keys(SUB16).forEach(function (lang) {
@@ -277,30 +254,7 @@
      esté, estos selectores no encuentran nada y la sección no hace nada. */
   var kaggle = $('.social[href*="kaggle.com"]');
   if (kaggle) kaggle.remove();
-  var ghRepos = $('.social[href="https://github.com/Nicolenki7"] small');
-  if (ghRepos && /15 repos/.test(ghRepos.textContent)) {
-    ghRepos.textContent = "Nicolenki7 · 22 repos públicos";
-  }
-  var kpiRepos = $('.kpi [data-count="15"]');
-  if (kpiRepos) {
-    kpiRepos.setAttribute("data-count", "22");
-    kpiRepos.textContent = "22";
-  }
-  /* KPIs de informes y de la terminal: el HTML dice 8 informes desde CSV. */
-  var kpiReports = $('.kpi [data-count="8"]');
-  if (kpiReports) {
-    kpiReports.setAttribute("data-count", "11");
-    kpiReports.textContent = "11";
-  }
-  $$(".term__line").forEach(function (line) {
-    if (line.textContent.indexOf("públicos") === -1) return;
-    var k = line.querySelector(".k");
-    if (k && k.textContent.trim() === "15") k.textContent = "22";
-    var c = line.querySelector(".c");
-    if (c && /8 con informe/.test(c.textContent)) {
-      c.textContent = c.textContent.replace("8 con informe", "11 con informe");
-    }
-  });
+  /* Repos: 15 activos (HTML/diccionarios). Informes: 11. Sin reescrituras. */
 
   /* ---------- 12b. galería de informes ---------- */
   /* Una sola lista manda: repositorio -> claves de texto en los diccionarios.
