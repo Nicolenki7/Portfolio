@@ -97,15 +97,15 @@ Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son vers
 
 ## Work Hub · Data Ops
 
-8 dashboards interactivos estilo Power BI en un solo sistema: https://globalstore-riesgo-envio.netlify.app
+8 dashboards interactivos estilo Power BI en un solo sistema: https://work-hub-data-ops.pages.dev
 
-- Global Store: https://globalstore-riesgo-envio.netlify.app/globalstore/
-- Energía-clima ES: https://globalstore-riesgo-envio.netlify.app/energia-clima-es/
-- Churn Telco: https://globalstore-riesgo-envio.netlify.app/churn-telco/
-- Olist: https://globalstore-riesgo-envio.netlify.app/olist/
-- AdTech: https://globalstore-riesgo-envio.netlify.app/adtech-fraude/
-- Data Mesh Logística: https://globalstore-riesgo-envio.netlify.app/data-mesh-logistica/
-- Query templates: https://globalstore-riesgo-envio.netlify.app/query-templates/
-- Mi stack: https://globalstore-riesgo-envio.netlify.app/mi-stack/
+- Global Store: https://work-hub-data-ops.pages.dev/globalstore/
+- Energía-clima ES: https://work-hub-data-ops.pages.dev/energia-clima-es/
+- Churn Telco: https://work-hub-data-ops.pages.dev/churn-telco/
+- Olist: https://work-hub-data-ops.pages.dev/olist/
+- AdTech: https://work-hub-data-ops.pages.dev/adtech-fraude/
+- Data Mesh Logística: https://work-hub-data-ops.pages.dev/data-mesh-logistica/
+- Query templates: https://work-hub-data-ops.pages.dev/query-templates/
+- Mi stack: https://work-hub-data-ops.pages.dev/mi-stack/
 
 Microsoft Fabric DP-600 · Analytics Engineer · zalazarn046@gmail.com
