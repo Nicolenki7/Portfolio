@@ -1,6 +1,6 @@
 # Portfolio — nicolenki7.github.io/Portfolio
 
-Sitio estático del portfolio de Nicolás Zalazar, Data Engineer en Mallorca.
+Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, disponibilidad inmediata). Credenciales destacadas: DP-600, AI-900 y Google Data Analytics.
 Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue y tarda alrededor de un minuto.
 
 - **En vivo:** https://nicolenki7.github.io/Portfolio/
@@ -11,15 +11,15 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 
 | # | Ancla | Qué contiene |
 | :-- | :-- | :-- |
-| — | `#top` | Portada: titular, rotador de roles, una terminal con el resumen del perfil y cuatro KPIs (22 repositorios públicos, 8 informes reproducibles, 3 pipelines con CI, 3 idiomas). |
-| 01 | `#stack` | Stack en dos bloques: lo que uso en producción y lo que estoy adoptando del ecosistema abierto. |
-| 02 | `#proyectos` | Doce tarjetas con filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
+| — | `#top` | Portada: titular, rotador de roles, una terminal con el resumen del perfil y cuatro KPIs (15 repositorios activos, 11 informes reproducibles, 3 pipelines con CI, 4 idiomas). |
+| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); dbt y Airflow figuran como en adopción, no como experiencia de producción. |
+| 02 | `#proyectos` | Quince repositorios activos, con doce tarjetas destacadas y filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
-| 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, Dataflows Gen2 por dbt, etc.). |
-| 05 | `#informes` | Los ocho informes reproducibles, con enlace directo a cada uno. |
-| 06 | `#certificaciones` | Dieciséis credenciales en rejilla (la primera, Microsoft DP-600) y, debajo, la formación: UDDI, DP-600 y los dos diplomas del SEPE 2026 con su código de verificación. |
-| 07 | `#idiomas` | Español nativo, inglés B2 y francés B1. |
-| 08 | `#contacto` | Email, LinkedIn, GitHub, WhatsApp, Tableau Public y el acceso al CV. |
+| 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
+| 05 | `#informes` | Los once informes reproducibles, con enlace directo a cada uno. |
+| 06 | `#certificaciones` | Dieciséis credenciales en rejilla (la primera, Microsoft DP-600) y, debajo, la formación: UDDI, DP-600, AI-900, Google Data Analytics y los dos diplomas del SEPE 2026 con su código de verificación. |
+| 07 | `#idiomas` | Español nativo, portugués C1, inglés B2 y francés B1. |
+| 08 | `#contacto` | Email (zalazarn046@gmail.com), Work Hub en Cloudflare, LinkedIn, GitHub, WhatsApp, Tableau Public y el acceso al CV. |
 
 ## Estructura
 
@@ -29,8 +29,8 @@ assets/
   base.css            variables, tipografía, layout
   components.css      tarjetas, navegación, botones, KPI
   hosp.css            bloque de hospitalidad y las reglas de orden de la sección 06
-  i18n-es.js          diccionario español (151 claves)
-  i18n-en.js          diccionario inglés (151 claves)
+  i18n-es.js          diccionario español (165 claves)
+  i18n-en.js          diccionario inglés (165 claves)
   i18n.js             aplica el idioma y recuerda la elección
   site.js             comportamiento: scroll, filtros, contadores, modal, Colab, tarjeta DP-600
 proyectos/            cuatro casos largos, con caso.css compartido
@@ -73,7 +73,7 @@ Los cuadernos se abren en Colab desde el propio repositorio, sin instalar nada. 
 
 ## Inventario de repositorios
 
-`proyectos/repositorios.html` cuenta qué hay en los 22 repositorios públicos: lenguaje principal, altas por mes y topics, más el recorrido por capas de la arquitectura de datos. No tiene una sola cifra escrita a mano: lee `assets/data/repos.csv` (una fila por repositorio, con lenguaje, fechas, topics, tamaño y descripción) y calcula los gráficos y la tabla en el navegador. Para actualizarlo alcanza con corregir la fila del CSV. El enlace desde la home lo agrega `assets/site.js`, en el bloque `11c`.
+`proyectos/repositorios.html` cuenta qué hay en el inventario de repositorios públicos (15 activos destacados en la home): lenguaje principal, altas por mes y topics, más el recorrido por capas de la arquitectura de datos. No tiene una sola cifra escrita a mano: lee `assets/data/repos.csv` (una fila por repositorio, con lenguaje, fechas, topics, tamaño y descripción) y calcula los gráficos y la tabla en el navegador. Para actualizarlo alcanza con corregir la fila del CSV. El enlace desde la home lo agrega `assets/site.js`, en el bloque `11c`.
 
 ## CV
 
@@ -97,7 +97,7 @@ Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son vers
 
 ## Work Hub · Data Ops
 
-8 dashboards interactivos estilo Power BI en un solo sistema: https://work-hub-data-ops.pages.dev
+8 dashboards interactivos estilo Power BI en un solo sistema, alojado en Cloudflare Pages: https://work-hub-data-ops.pages.dev
 
 - Global Store: https://work-hub-data-ops.pages.dev/globalstore/
 - Energía-clima ES: https://work-hub-data-ops.pages.dev/energia-clima-es/
@@ -108,4 +108,4 @@ Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son vers
 - Query templates: https://work-hub-data-ops.pages.dev/query-templates/
 - Mi stack: https://work-hub-data-ops.pages.dev/mi-stack/
 
-Microsoft Fabric DP-600 · Analytics Engineer · zalazarn046@gmail.com
+BI/Data Engineering · DP-600 · AI-900 · Google Data Analytics · Felanitx · remoto España/UE · híbrido en Palma · disponibilidad inmediata · zalazarn046@gmail.com
