@@ -58,5 +58,7 @@
 #certificaciones > .hosp-grid{order:3;margin-top:34px}
 
 @media (max-width:900px){
-  .lang-switch{display:none}
+  .nav__inner{gap:10px;padding:12px 16px}
+  .brand{margin-right:auto}
+  .lang-btn{padding:5px 8px}
 }
