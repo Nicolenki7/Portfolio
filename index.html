@@ -48,7 +48,7 @@
     <div class="hub-strip__main">
       <p class="hub-strip__eyebrow"><span aria-hidden="true"></span>work-hub · data-ops · cloudflare</p>
       <h2>8 dashboards interactivos en un solo sistema</h2>
-      <p class="hub-strip__copy">La prueba en vivo: lakehouse, pipeline, modelo semántico y código ETL en cada proyecto. Identidad Microsoft Fabric DP-600; base actual open source con DuckDB, Python, SQL, n8n, Supabase y GitHub Actions.</p>
+      <p class="hub-strip__copy">La prueba en vivo: 8 dashboards curados de mis proyectos (no son 8 repositorios: en GitHub hay 15 repos activos). Lakehouse, pipeline, modelo semántico y código ETL en cada uno. Identidad Microsoft Fabric DP-600; base actual open source con DuckDB, Python, SQL, n8n, Supabase y GitHub Actions.</p>
     </div>
     <nav class="hub-strip__links" aria-label="Dashboards del Work Hub">
       <a class="hub-strip__cta" href="https://work-hub-data-ops.pages.dev" target="_blank" rel="noopener">Abrir Work Hub ↗</a>
@@ -159,8 +159,8 @@
   <section class="section wrap" id="proyectos">
     <div class="section__head reveal">
       <span class="num">02 — Proyectos</span>
-      <h2 class="section__title" data-i18n="proj.title">15 repositorios activos, con lo que hay dentro</h2>
-      <p class="section__sub" data-i18n="proj.sub">Doce tarjetas destacadas de los 15 repositorios activos. Cada una enlaza al código, al plan de ejecución y —cuando el dataset lo permite— a un informe generado leyendo el CSV del repo.</p>
+      <h2 class="section__title" data-i18n="proj.title">13 proyectos de datos activos, con lo que hay dentro</h2>
+      <p class="section__sub" data-i18n="proj.sub">Trece tarjetas: los 13 proyectos de datos de mis 15 repositorios activos en GitHub (los otros 2 son este portfolio y el README de perfil; en total hay 20 repos públicos, con 5 archivados). De esos proyectos, 8 tienen además dashboard interactivo en el Work Hub. Cada tarjeta enlaza al código y —cuando el dataset lo permite— a un informe generado leyendo el CSV del repo.</p>
     </div>
 
     <div class="filters reveal" role="tablist" aria-label="Filtrar proyectos">
@@ -173,6 +173,17 @@
     </div>
 
     <div class="grid">
+      <article class="card reveal" data-cat="datos analitica">
+        <div class="card__top"><span class="tag" data-i18n="tag.dataeng">Ingeniería de datos</span><span class="badge badge--ci" data-i18n="badge.ci">CI verde</span></div>
+        <h3 data-i18n="c13.title">Energía-clima ES · PVPC + clima</h3>
+        <p data-i18n-html="c13.desc">Ingesta horaria del precio PVPC (REE) y clima de Palma (Open-Meteo) a DuckDB, con marts SQL y cron diario en GitHub Actions. También es uno de los 8 dashboards del Work Hub.</p>
+        <ul class="stack-list"><li>DuckDB</li><li>Python</li><li>SQL</li><li>GitHub Actions</li></ul>
+        <div class="card__links">
+          <a class="card__link" href="https://work-hub-data-ops.pages.dev/energia-clima-es/" target="_blank" rel="noopener"><span data-i18n="lk.report">Informe</span> ↗</a>
+          <a class="card__link" href="https://github.com/Nicolenki7/energia-clima-es" target="_blank" rel="noopener"><span data-i18n="lk.repo">Repo</span> ↗</a>
+        </div>
+      </article>
+
       <article class="card reveal" data-cat="datos fabric">
         <div class="card__top"><span class="tag" data-i18n="tag.dataeng">Ingeniería de datos</span><span class="badge badge--fabric" data-i18n="badge.fabric">Fabric · original</span></div>
         <h3 data-i18n="c1.title">Data Mesh · Logística</h3>

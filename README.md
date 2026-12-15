@@ -13,7 +13,7 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 | :-- | :-- | :-- |
 | — | `#top` | Portada: titular, rotador de roles, una terminal con el resumen del perfil y cuatro KPIs (15 repositorios activos, 11 informes reproducibles, 3 pipelines con CI, 4 idiomas). |
 | 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); dbt y Airflow figuran como en adopción, no como experiencia de producción. |
-| 02 | `#proyectos` | Quince repositorios activos, con doce tarjetas destacadas y filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
+| 02 | `#proyectos` | Trece proyectos de datos activos (de 15 repositorios activos; 20 públicos con 5 archivados), con trece tarjetas y filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
 | 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
 | 05 | `#informes` | Los once informes reproducibles, con enlace directo a cada uno. |
@@ -73,7 +73,7 @@ Los cuadernos se abren en Colab desde el propio repositorio, sin instalar nada. 
 
 ## Inventario de repositorios
 
-`proyectos/repositorios.html` cuenta qué hay en el inventario de repositorios públicos (15 activos destacados en la home): lenguaje principal, altas por mes y topics, más el recorrido por capas de la arquitectura de datos. No tiene una sola cifra escrita a mano: lee `assets/data/repos.csv` (una fila por repositorio, con lenguaje, fechas, topics, tamaño y descripción) y calcula los gráficos y la tabla en el navegador. Para actualizarlo alcanza con corregir la fila del CSV. El enlace desde la home lo agrega `assets/site.js`, en el bloque `11c`.
+`proyectos/repositorios.html` cuenta qué hay en el inventario de repositorios públicos (20 públicos: 15 activos + 5 archivados; 13 proyectos de datos en la home): lenguaje principal, altas por mes y topics, más el recorrido por capas de la arquitectura de datos. No tiene una sola cifra escrita a mano: lee `assets/data/repos.csv` (una fila por repositorio, con lenguaje, fechas, topics, tamaño y descripción) y calcula los gráficos y la tabla en el navegador. Para actualizarlo alcanza con corregir la fila del CSV. El enlace desde la home lo agrega `assets/site.js`, en el bloque `11c`.
 
 ## CV
 
