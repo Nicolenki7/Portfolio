@@ -271,9 +271,9 @@
     { repo: "ETFbook-data-analytics-case-study", t: "rp6", s: "rp6s" },
     { repo: "Online-Retail-Business-Analysis", t: "rp7", s: "rp7s" },
     { repo: "German_Credit_Scoring_Data", t: "rp8", s: "rp8s" },
-    { repo: "AdTech-Fraud-Detection-Platform", t: "rp9", s: "rp9s", url: "informes/adtech-fraude/report.html" },
-    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", t: "rp10", s: "rp10s", url: "informes/olist-ecommerce/report.html" },
-    { repo: "etf-market-terminal", t: "rp11", s: "rp11s", url: "informes/etf-terminal/report.html" }
+    { repo: "AdTech-Fraud-Detection-Platform", t: "rp9", s: "rp9s" },
+    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", t: "rp10", s: "rp10s" },
+    { repo: "etf-market-terminal", t: "rp11", s: "rp11s" }
   ];
   var reports = $(".reports");
   if (reports) {
@@ -284,7 +284,7 @@
       var a = document.createElement("a");
       /* is-in directo: el observer del bloque 2 ya pasó y no vería estas. */
       a.className = "report reveal is-in";
-      a.href = it.url || ("https://nicolenki7.github.io/" + it.repo + "/report.html");
+      a.href = "informes/" + it.repo + "/report.html";
       a.target = "_blank";
       a.rel = "noopener";
       var tb = document.createElement("b");
@@ -305,7 +305,7 @@
   $$('a[href*="/blob/main/docs/report.html"]').forEach(function (a) {
     a.href = a.href.replace(
       /^https:\/\/github\.com\/Nicolenki7\/([^\/]+)\/blob\/main\/docs\/report\.html$/,
-      "https://nicolenki7.github.io/$1/report.html"
+      "informes/$1/report.html"
     );
   });
   var REPORTS_EXTRA = {
@@ -315,7 +315,7 @@
   };
   $$(".card").forEach(function (card) {
     var row = card.querySelector(".card__links");
-    if (!row || row.querySelector('a[href*="nicolenki7.github.io"]')) return;
+    if (!row || row.querySelector('a[href*="informes/"]')) return;
     var links = row.querySelectorAll('a[href^="https://github.com/Nicolenki7/"]');
     for (var n = 0; n < links.length; n++) {
       var seg = links[n].getAttribute("href")
@@ -326,7 +326,7 @@
       ra.className = "card__link";
       ra.setAttribute("data-report", "");
       ra.setAttribute("data-i18n", "lk.report");
-      ra.href = "https://nicolenki7.github.io/" + seg + "/report.html";
+      ra.href = "informes/" + seg + "/report.html";
       ra.target = "_blank";
       ra.rel = "noopener";
       ra.textContent = ((dict2 && dict2["lk.report"]) || "Informe") + " ↗";
