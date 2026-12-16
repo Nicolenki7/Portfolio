@@ -1,48 +1,16 @@
-name: Publicar fuente Portfolio 69a5295
+name: Enlaces locales de informes
 "on":
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["portfolio.zip"]
 permissions:
   contents: write
 jobs:
-  unpack:
+  patch:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Descomprimir y sincronizar fuente exacta
+      - name: Pasar los 11 informes a enlaces locales
         run: |
           set -euo pipefail
-          test -f portfolio.zip
-          rm -rf /tmp/src && mkdir -p /tmp/src
-          unzip -q portfolio.zip -d /tmp/src
-          python3 - <<'PY'
-          import os, sys
-          root = "/tmp/src"
-          if not os.path.isfile(os.path.join(root, "index.html")):
-              cands = [os.path.join(root, d) for d in os.listdir(root) if os.path.isfile(os.path.join(root, d, "index.html"))]
-              if len(cands) != 1:
-                  sys.exit("Raiz no localizada: %r" % cands)
-              root = cands[0]
-          slugs = "churn-telco resenas-sentimiento egatur-turismo global-store crypto-retornos etfbook-flujos retail-rfm german-credit adtech-fraude olist-ecommerce etf-terminal".split()
-          missing = [s for s in slugs if not os.path.isfile(os.path.join(root, "informes", s, "report.html"))]
-          for p in ["index.html", "assets/fabric-report.css", "assets/site.js"]:
-              if not os.path.isfile(os.path.join(root, p)):
-                  missing.append(p)
-          files = sum(len(f) for _, _, f in os.walk(root))
-          print("ROOT", root, "FILES", files, "MISSING", missing)
-          for s in slugs:
-              fp = os.path.join(root, "informes", s, "report.html")
-              print(s, os.path.getsize(fp) if os.path.exists(fp) else 0)
-          if missing or files < 40:
-              sys.exit("Fuente incompleta, no se sincroniza")
-          open("/tmp/root.txt", "w").write(root)
-          PY
-          ROOT="$(cat /tmp/root.txt)"
-          rsync -a --delete --exclude ".git/" --exclude "portfolio.zip" --exclude ".github/workflows/unpack-portfolio.yml" --exclude "__MACOSX/" "$ROOT"/ ./
-          rm -f portfolio.zip .github/workflows/unpack-portfolio.yml
-          find . -name .DS_Store -delete
           python3 - <<'PY'
           import re
           mapping = {
@@ -64,27 +32,28 @@ jobs:
               pat = r'(\{ repo: "' + re.escape(repo) + r'", t: "rp\d+", s: "rp\d+s")(?:, url: "[^"]*")?( \})'
               text, n = re.subn(pat, r'\1, url: "informes/' + slug + r'/report.html"\2', text)
               print(repo, "informes-entry", n)
+              assert n == 1, repo
           if "INFORME_LOCAL" not in text:
               entries = ",\n".join('    "%s": "informes/%s/report.html"' % (r, s) for r, s in mapping.items())
               block = "  var INFORME_LOCAL = {\n" + entries + "\n  };\n"
               marker = '$$(' + "'" + 'a[href*="/blob/main/docs/report.html"]' + "'" + ')'
-              if marker in text:
-                  text = text.replace(marker, block + "  " + marker, 1)
-                  print("map inserted")
+              assert marker in text
+              text = text.replace(marker, block + "  " + marker, 1)
+              print("map inserted")
           text, n = re.subn(r'"https://nicolenki7\.github\.io/\$1/report\.html"', 'function (m, repo) { return INFORME_LOCAL[repo] || ("https://nicolenki7.github.io/" + repo + "/report.html"); }', text)
           print("blob-rewrite", n)
           text, n = re.subn(r'ra\.href = "https://nicolenki7\.github\.io/" \+ seg \+ "/report\.html";', 'ra.href = INFORME_LOCAL[seg] || ("https://nicolenki7.github.io/" + seg + "/report.html");', text)
           print("extra-rewrite", n)
           open(path, "w", encoding="utf-8").write(text)
           for slug in mapping.values():
-              assert "informes/%s/report.html" % slug in text, slug
+              assert text.count("informes/%s/report.html" % slug) >= 2, slug
           print("11 enlaces locales presentes en site.js")
           PY
           node --check assets/site.js
+          rm -f .github/workflows/unpack-portfolio.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git status --short
-          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
-          git commit -m "Publicar fuente corregida 69a5295: 11 informes Fabric ricos y enlaces locales"
+          git commit -m "Informes: los 11 enlaces locales (preserva f49e07e)"
           git push
