@@ -284,7 +284,7 @@
       var a = document.createElement("a");
       /* is-in directo: el observer del bloque 2 ya pasó y no vería estas. */
       a.className = "report reveal is-in";
-      a.href = "informes/" + it.repo + "/report.html";
+      a.href = it.url;
       a.target = "_blank";
       a.rel = "noopener";
       var tb = document.createElement("b");
@@ -318,7 +318,7 @@
   $$('a[href*="/blob/main/docs/report.html"]').forEach(function (a) {
     a.href = a.href.replace(
       /^https:\/\/github\.com\/Nicolenki7\/([^\/]+)\/blob\/main\/docs\/report\.html$/,
-      "informes/$1/report.html"
+      function (m, repo) { return INFORME_LOCAL[repo]; }
     );
   });
   var REPORTS_EXTRA = {
@@ -339,7 +339,7 @@
       ra.className = "card__link";
       ra.setAttribute("data-report", "");
       ra.setAttribute("data-i18n", "lk.report");
-      ra.href = "informes/" + seg + "/report.html";
+      ra.href = INFORME_LOCAL[seg];
       ra.target = "_blank";
       ra.rel = "noopener";
       ra.textContent = ((dict2 && dict2["lk.report"]) || "Informe") + " ↗";
