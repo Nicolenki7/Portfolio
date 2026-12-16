@@ -1,6 +1,6 @@
 # Portfolio — nicolenki7.github.io/Portfolio
 
-Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, disponibilidad inmediata). Credenciales destacadas: DP-600, AI-900 y Google Data Analytics.
+Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, presencial a ≤30 km de Felanitx, disponibilidad inmediata). Credenciales destacadas: DP-600, AI-900 y Google Data Analytics.
 Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue y tarda alrededor de un minuto.
 
 - **En vivo:** https://nicolenki7.github.io/Portfolio/
@@ -12,7 +12,7 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 | # | Ancla | Qué contiene |
 | :-- | :-- | :-- |
 | — | `#top` | Portada: titular, rotador de roles, una terminal con el resumen del perfil y cuatro KPIs (15 repositorios activos, 11 informes reproducibles, 3 pipelines con CI, 4 idiomas). |
-| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); dbt y Airflow figuran como en adopción, no como experiencia de producción. |
+| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query…; n8n/Supabase declarados sin evidencia en repositorios); dbt y Airflow figuran como en adopción, no como experiencia de producción. |
 | 02 | `#proyectos` | Trece proyectos de datos activos (de 15 repositorios activos; 20 públicos con 5 archivados), con trece tarjetas y filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
 | 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
@@ -54,7 +54,7 @@ Toda clave nueva tiene que existir en **los dos** diccionarios. Si falta en uno,
 
 ## Informes y cuadernos
 
-Los informes **no se generan en este repositorio**. Cada proyecto publica su propio `docs/report.html` a partir del CSV versionado en ese mismo repo, y este sitio solo enlaza:
+Los once informes Fabric viven en `informes/*/report.html` con `assets/fabric-report.css` compartida (EGATUR: cuotas medias, Cataluña 18,9% y aeropuerto 89,5%). Work Hub: 8 dashboards = 6 proyectos con repositorio + Query templates + Mi stack. Cada proyecto publica su propio `docs/report.html` a partir del CSV versionado en ese mismo repo, y este sitio solo enlaza:
 
 | Proyecto | Informe |
 | :-- | :-- |
