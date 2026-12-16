@@ -271,9 +271,9 @@
     { repo: "ETFbook-data-analytics-case-study", t: "rp6", s: "rp6s" },
     { repo: "Online-Retail-Business-Analysis", t: "rp7", s: "rp7s" },
     { repo: "German_Credit_Scoring_Data", t: "rp8", s: "rp8s" },
-    { repo: "AdTech-Fraud-Detection-Platform", t: "rp9", s: "rp9s" },
-    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", t: "rp10", s: "rp10s" },
-    { repo: "etf-market-terminal", t: "rp11", s: "rp11s" }
+    { repo: "AdTech-Fraud-Detection-Platform", t: "rp9", s: "rp9s", url: "informes/adtech-fraude/report.html" },
+    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", t: "rp10", s: "rp10s", url: "informes/olist-ecommerce/report.html" },
+    { repo: "etf-market-terminal", t: "rp11", s: "rp11s", url: "informes/etf-terminal/report.html" }
   ];
   var reports = $(".reports");
   if (reports) {
@@ -284,7 +284,7 @@
       var a = document.createElement("a");
       /* is-in directo: el observer del bloque 2 ya pasó y no vería estas. */
       a.className = "report reveal is-in";
-      a.href = "https://nicolenki7.github.io/" + it.repo + "/report.html";
+      a.href = it.url || ("https://nicolenki7.github.io/" + it.repo + "/report.html");
       a.target = "_blank";
       a.rel = "noopener";
       var tb = document.createElement("b");
