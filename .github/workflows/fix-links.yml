@@ -1,0 +1,43 @@
+name: Corregir href de informes
+"on":
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enlaces por slug y CSS versionado
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import glob
+          path = "assets/site.js"
+          text = open(path, encoding="utf-8").read()
+          reps = [
+              ('a.href = "informes/" + it.repo + "/report.html";', 'a.href = it.url;'),
+              ('"informes/$1/report.html"', 'function (m, repo) { return INFORME_LOCAL[repo]; }'),
+              ('ra.href = "informes/" + seg + "/report.html";', 'ra.href = INFORME_LOCAL[seg];'),
+          ]
+          for old, new in reps:
+              n = text.count(old)
+              print(old, n)
+              assert n == 1, old
+              text = text.replace(old, new)
+          open(path, "w", encoding="utf-8").write(text)
+          for fp in sorted(glob.glob("informes/*/report.html")):
+              h = open(fp, encoding="utf-8").read()
+              h2 = h.replace('href="../../assets/fabric-report.css"', 'href="../../assets/fabric-report.css?v=69a5295"')
+              print(fp, h2 != h)
+              if h2 != h:
+                  open(fp, "w", encoding="utf-8").write(h2)
+          PY
+          node --check assets/site.js
+          rm -f .github/workflows/fix-links.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Informes: enlaces locales por slug y fabric-report.css versionado"
+          git push
