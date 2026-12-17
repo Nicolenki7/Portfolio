@@ -77,3 +77,9 @@ body::after{
   .container,.content-section{max-width:100%}
   img,svg,iframe{max-width:100%}
 }
+
+/* audit 2026-12-17: hallmark/modern-web floor */
+:focus-visible{outline:2px solid var(--accent-color,#00b7c3);outline-offset:3px}
+img,svg{max-width:100%}
+@media (max-width:700px){table{display:block;overflow-x:auto;max-width:100%}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}

@@ -94,12 +94,12 @@ svg text{fill:#323130!important}
 
 /* P1 8-size: ribbon scroll + status wrap */
 .fab-ribbon{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
-.fab-ribbon span,.fab-ribbon .tag{white-space:nowrap;scroll-snap-align:start;flex:none}
+.fab-ribbon a,.fab-ribbon span,.fab-ribbon .tag{white-space:nowrap;scroll-snap-align:start;flex:none}
 @media(max-width:768px){.fab-ribbon{padding:6px 6px 0}.fab-ribbon span{padding:7px 9px}}
 @media(max-width:430px){
  .fab-status{height:auto;min-height:28px;flex-wrap:wrap;gap:2px 10px;padding:4px 10px;line-height:1.35}
  .fab-status .sp{display:none}
- .fab-top{gap:8px;padding:0 10px}.fab-top b{overflow:hidden;text-overflow:ellipsis}
+ .fab-top{gap:6px;padding:0 8px}.fab-top b{overflow:hidden;text-overflow:ellipsis;font-size:13px}.fab-top a{padding:5px 7px;font-size:11.5px}
 }
 :focus-visible{outline:2px solid var(--fab-cyan);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
