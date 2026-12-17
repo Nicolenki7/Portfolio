@@ -48,7 +48,7 @@ en UDDI (grupo Universidad Europea).
 - Almacenamiento: Delta Lake, Parquet, esquema estrella, medallion
 - BI: Power BI (DAX, Power Query), Tableau, Looker Studio, Streamlit
 - Calidad: tests de contrato, validación QA/QC, GitHub Actions
-- Cloud / datos: Azure (AI-900), Snowflake, BigQuery (claim cloud sin evidencia retirado)
+- Cloud / datos: Azure (AI-900), Snowflake, BigQuery (claim cloud retirado)
 
 **Experiencia**
 

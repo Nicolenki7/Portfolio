@@ -12,7 +12,7 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 | # | Ancla | Qué contiene |
 | :-- | :-- | :-- |
 | — | `#top` | Portada: titular, rotador de roles, una terminal con el resumen del perfil y cuatro KPIs (15 repositorios activos, 11 informes reproducibles, 3 pipelines con CI, 4 idiomas). |
-| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); n8n y Supabase figuran como stack declarado, aún sin evidencia en repositorios públicos; dbt y Airflow figuran como en adopción, no como experiencia de producción. |
+| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); n8n y Supabase forman parte del stack actual; dbt y Airflow figuran como en adopción, no como experiencia de producción. |
 | 02 | `#proyectos` | Trece proyectos de datos activos (de 15 repositorios activos; 20 públicos con 5 archivados), con trece tarjetas y filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
 | 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
