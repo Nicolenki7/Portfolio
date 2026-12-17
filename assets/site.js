@@ -263,17 +263,17 @@
      página publicada en GitHub Pages, no al blob del repo (que muestra el
      HTML como código fuente). */
   var INFORMES = [
-    { repo: "Customer-Churn-Project", t: "rp1", s: "rp1s", url: "informes/churn-telco/report.html" },
-    { repo: "Customer-Sentiment-Analysis-Product-Improvement-Drivers", t: "rp2", s: "rp2s", url: "informes/resenas-sentimiento/report.html" },
-    { repo: "ETL_Egatur_INE_Esp", t: "rp3", s: "rp3s", url: "informes/egatur-turismo/report.html" },
-    { repo: "Tech_GlobalStore_Retail_Analysis-Fabric", t: "rp4", s: "rp4s", url: "informes/global-store/report.html" },
-    { repo: "Crypto_Medallion_Analytics", t: "rp5", s: "rp5s", url: "informes/crypto-retornos/report.html" },
-    { repo: "ETFbook-data-analytics-case-study", t: "rp6", s: "rp6s", url: "informes/etfbook-flujos/report.html" },
-    { repo: "Online-Retail-Business-Analysis", t: "rp7", s: "rp7s", url: "informes/retail-rfm/report.html" },
-    { repo: "German_Credit_Scoring_Data", t: "rp8", s: "rp8s", url: "informes/german-credit/report.html" },
-    { repo: "AdTech-Fraud-Detection-Platform", t: "rp9", s: "rp9s", url: "informes/adtech-fraude/report.html" },
-    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", t: "rp10", s: "rp10s", url: "informes/olist-ecommerce/report.html" },
-    { repo: "etf-market-terminal", t: "rp11", s: "rp11s", url: "informes/etf-terminal/report.html" }
+    { repo: "Customer-Churn-Project", t: "rp1", s: "rp1s" },
+    { repo: "Customer-Sentiment-Analysis-Product-Improvement-Drivers", t: "rp2", s: "rp2s" },
+    { repo: "ETL_Egatur_INE_Esp", t: "rp3", s: "rp3s" },
+    { repo: "Tech_GlobalStore_Retail_Analysis-Fabric", t: "rp4", s: "rp4s" },
+    { repo: "Crypto_Medallion_Analytics", t: "rp5", s: "rp5s" },
+    { repo: "ETFbook-data-analytics-case-study", t: "rp6", s: "rp6s" },
+    { repo: "Online-Retail-Business-Analysis", t: "rp7", s: "rp7s" },
+    { repo: "German_Credit_Scoring_Data", t: "rp8", s: "rp8s" },
+    { repo: "AdTech-Fraud-Detection-Platform", t: "rp9", s: "rp9s" },
+    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", t: "rp10", s: "rp10s" },
+    { repo: "etf-market-terminal", t: "rp11", s: "rp11s" }
   ];
   var reports = $(".reports");
   if (reports) {
@@ -284,7 +284,7 @@
       var a = document.createElement("a");
       /* is-in directo: el observer del bloque 2 ya pasó y no vería estas. */
       a.className = "report reveal is-in";
-      a.href = it.url;
+      a.href = "informes/" + it.repo + "/report.html";
       a.target = "_blank";
       a.rel = "noopener";
       var tb = document.createElement("b");
@@ -302,23 +302,10 @@
   /* ---------- 12c. informes de las tarjetas -> Pages ---------- */
   /* Los enlaces a docs/report.html en el blob abren código fuente. Se reescriben
      a la URL publicada, y se añade el enlace donde la tarjeta no lo tenía. */
-    var INFORME_LOCAL = {
-    "Customer-Churn-Project": "informes/churn-telco/report.html",
-    "Customer-Sentiment-Analysis-Product-Improvement-Drivers": "informes/resenas-sentimiento/report.html",
-    "ETL_Egatur_INE_Esp": "informes/egatur-turismo/report.html",
-    "Tech_GlobalStore_Retail_Analysis-Fabric": "informes/global-store/report.html",
-    "Crypto_Medallion_Analytics": "informes/crypto-retornos/report.html",
-    "ETFbook-data-analytics-case-study": "informes/etfbook-flujos/report.html",
-    "Online-Retail-Business-Analysis": "informes/retail-rfm/report.html",
-    "German_Credit_Scoring_Data": "informes/german-credit/report.html",
-    "AdTech-Fraud-Detection-Platform": "informes/adtech-fraude/report.html",
-    "Olist_E-commerce-Microsoft-Fabric-Project": "informes/olist-ecommerce/report.html",
-    "etf-market-terminal": "informes/etf-terminal/report.html"
-  };
   $$('a[href*="/blob/main/docs/report.html"]').forEach(function (a) {
     a.href = a.href.replace(
       /^https:\/\/github\.com\/Nicolenki7\/([^\/]+)\/blob\/main\/docs\/report\.html$/,
-      function (m, repo) { return INFORME_LOCAL[repo]; }
+      "informes/$1/report.html"
     );
   });
   var REPORTS_EXTRA = {
@@ -339,7 +326,7 @@
       ra.className = "card__link";
       ra.setAttribute("data-report", "");
       ra.setAttribute("data-i18n", "lk.report");
-      ra.href = INFORME_LOCAL[seg];
+      ra.href = "informes/" + seg + "/report.html";
       ra.target = "_blank";
       ra.rel = "noopener";
       ra.textContent = ((dict2 && dict2["lk.report"]) || "Informe") + " ↗";

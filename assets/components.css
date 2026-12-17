@@ -41,7 +41,7 @@
 .filter{
   font-family:var(--mono);font-size:.76rem;color:var(--dim);cursor:pointer;
   border:1px solid var(--line);background:transparent;padding:8px 13px;border-radius:999px;
-  transition:all .22s var(--ease);
+  transition:color .22s var(--ease),border-color .22s var(--ease),background-color .22s var(--ease);
 }
 .filter:hover{color:var(--txt);border-color:var(--line2)}
 .filter.is-on{background:var(--txt);color:#04070c;border-color:var(--txt);font-weight:600}

@@ -11,7 +11,7 @@ desde Portugal» y «Contrato Directo en Portugal (Permiso de Trabajo de Portuga
 Hoy vives en Mallorca, España, con residencia UE: no necesitas permiso de trabajo.
 Un reclutador español que lea eso te descarta en el primer filtro.
 2. **«Junior».** El resumen dice «Data Analyst y Data Engineer Junior». Con dos años de
-experiencia profesional, 15 repositorios, 8 informes reproducibles y 3 pipelines con CI,
+experiencia profesional, 15 repositorios activos, 11 informes reproducibles y 3 pipelines con CI,
 «Junior» te resta antes de que lean nada.
 3. **«Especializado en Microsoft Fabric».** Ya no tienes acceso a Fabric. Ponerlo como
 centro del perfil te deja sin stack verificable. Va como origen de varios proyectos,
@@ -65,7 +65,7 @@ en UDDI (grupo Universidad Europea).
 - **Retail RFM:** 4.338 clientes segmentados; 1.050 leales y 1.015 dormidos.
 - **Churn telco:** 7.043 clientes; month-to-month concentra el 55% de la base.
 - **EGATUR (INE):** ETL de 5 tablas a un maestro longitudinal con tests de contrato.
-- **Global Store:** 9.800 pedidos, esquema estrella, port a DuckDB que corre sin licencia.
+- **Global Store:** 9.800 líneas de pedido, esquema estrella, port a DuckDB que corre sin licencia.
 - **Crypto medallion:** 3 capas; el informe declara el CSV fuente vacío en vez de taparlo.
 
 **Formación y certificaciones**

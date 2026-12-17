@@ -1,6 +1,6 @@
 # Portfolio — nicolenki7.github.io/Portfolio
 
-Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, presencial a ≤30 km de Felanitx, disponibilidad inmediata). Credenciales destacadas: DP-600, AI-900 y Google Data Analytics.
+Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, presencial ≤30 km de Felanitx, disponibilidad inmediata). Credenciales destacadas: DP-600, AI-900 y Google Data Analytics.
 Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue y tarda alrededor de un minuto.
 
 - **En vivo:** https://nicolenki7.github.io/Portfolio/
@@ -12,7 +12,7 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 | # | Ancla | Qué contiene |
 | :-- | :-- | :-- |
 | — | `#top` | Portada: titular, rotador de roles, una terminal con el resumen del perfil y cuatro KPIs (15 repositorios activos, 11 informes reproducibles, 3 pipelines con CI, 4 idiomas). |
-| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query…; n8n/Supabase declarados sin evidencia en repositorios); dbt y Airflow figuran como en adopción, no como experiencia de producción. |
+| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); n8n y Supabase figuran como stack declarado, aún sin evidencia en repositorios públicos; dbt y Airflow figuran como en adopción, no como experiencia de producción. |
 | 02 | `#proyectos` | Trece proyectos de datos activos (de 15 repositorios activos; 20 públicos con 5 archivados), con trece tarjetas y filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
 | 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
@@ -54,7 +54,7 @@ Toda clave nueva tiene que existir en **los dos** diccionarios. Si falta en uno,
 
 ## Informes y cuadernos
 
-Los once informes Fabric viven en `informes/*/report.html` con `assets/fabric-report.css` compartida (EGATUR: cuotas medias, Cataluña 18,9% y aeropuerto 89,5%). Work Hub: 8 dashboards = 6 proyectos con repositorio + Query templates + Mi stack. Cada proyecto publica su propio `docs/report.html` a partir del CSV versionado en ese mismo repo, y este sitio solo enlaza:
+Los informes **no se generan en este repositorio**. Cada proyecto publica su propio `docs/report.html` a partir del CSV versionado en ese mismo repo, y este sitio solo enlaza:
 
 | Proyecto | Informe |
 | :-- | :-- |
@@ -97,7 +97,7 @@ Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son vers
 
 ## Work Hub · Data Ops
 
-8 dashboards interactivos estilo Power BI en un solo sistema, alojado en Cloudflare Pages: https://work-hub-data-ops.pages.dev
+8 dashboards interactivos estilo Power BI en un solo sistema (6 proyectos con repositorio + Query templates y Mi stack; 13 proyectos de datos en 15 repos activos, 20 públicos), alojado en Cloudflare Pages: https://work-hub-data-ops.pages.dev
 
 - Global Store: https://work-hub-data-ops.pages.dev/globalstore/
 - Energía-clima ES: https://work-hub-data-ops.pages.dev/energia-clima-es/
@@ -108,4 +108,4 @@ Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son vers
 - Query templates: https://work-hub-data-ops.pages.dev/query-templates/
 - Mi stack: https://work-hub-data-ops.pages.dev/mi-stack/
 
-BI/Data Engineering · DP-600 · AI-900 · Google Data Analytics · Felanitx · remoto España/UE · híbrido en Palma · disponibilidad inmediata · zalazarn046@gmail.com
+BI/Data Engineering · DP-600 · AI-900 · Google Data Analytics · Felanitx · remoto España/UE · híbrido en Palma · presencial ≤30 km de Felanitx · disponibilidad inmediata · zalazarn046@gmail.com

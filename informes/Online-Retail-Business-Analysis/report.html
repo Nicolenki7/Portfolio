@@ -1,0 +1,96 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online Retail: ¿de quién depende la facturación?</title><style>:root{--t:#1f2328;--g:#57606a;--l:#d0d7de;--a:#0f62fe;--r:#da1e28;--f:#f6f8fa}
+*{box-sizing:border-box}
+body{margin:0;color:var(--t);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.w{max-width:1000px;margin:0 auto;padding:40px 24px 64px}
+header{border-bottom:1px solid var(--l);padding-bottom:24px}
+.eb{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--a);font-weight:700}
+h1{font-size:30px;line-height:1.25;margin:10px 0 12px;letter-spacing:-.02em}
+h2{font-size:19px;margin:0 0 4px}
+.pq{color:var(--g);font-size:16px;max-width:70ch;margin:0}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:28px 0 8px}
+.k div{background:var(--f);border:1px solid var(--l);border-radius:10px;padding:14px 16px}
+.k b{display:block;font-size:24px;letter-spacing:-.02em}
+.k span{font-size:12px;color:var(--g);text-transform:uppercase;letter-spacing:.06em}
+.k em{display:block;font-size:12px;color:var(--g);font-style:normal}
+.fl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:28px 0 4px}
+.fl i{font-size:12px;color:var(--g);text-transform:uppercase;letter-spacing:.06em;font-style:normal;margin-right:4px}
+button{font:inherit;font-size:13px;padding:6px 14px;border-radius:999px;border:1px solid var(--l);background:#fff;color:var(--g);cursor:pointer;transition:.15s}
+button:hover{border-color:var(--a);color:var(--a)}
+button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+section{margin:36px 0}
+.s{color:var(--g);font-size:13px;margin:0 0 18px}
+.b{display:grid;gap:9px}
+.f{display:grid;grid-template-columns:132px 1fr 92px;gap:12px;align-items:center}
+.f u{font-size:13px;color:var(--g);text-align:right;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.p{background:var(--f);border-radius:4px;height:22px;overflow:hidden}
+.p div{height:100%;background:var(--a);border-radius:4px;transition:width .35s}
+.p .neg{background:var(--r)}
+.f s{font-size:13px;font-variant-numeric:tabular-nums;font-weight:600;text-align:right;text-decoration:none}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--l)}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--g)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+ul,ol{color:var(--g);font-size:13.5px;padding-left:20px}
+li{margin:6px 0}
+footer{border-top:1px solid var(--l);margin-top:44px;padding-top:16px;font-size:12px;color:var(--g)}
+code{background:var(--f);padding:2px 5px;border-radius:4px;font-size:12.5px}</style><link rel="stylesheet" href="../../assets/fabric-report.css?v=20261217p1p2"></head><body><div class="fab-top"><span class="waffle"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><b>Work Hub · Data Ops</b><span class="crumb">Portfolio&nbsp;›&nbsp;Informes&nbsp;›&nbsp;Retail · RFM</span><span class="sp"></span><a href="../../">Portfolio</a><a href="https://work-hub-data-ops.pages.dev/">Work Hub</a><a href="https://github.com/Nicolenki7/Online-Retail-Business-Analysis">Repo</a><span class="avatar">NZ</span></div>
+<nav class="fab-rail" aria-label="Informes"><h4>En este informe</h4><a href="#ingresos-por-segmento"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Ingresos por segmento</a><a href="#clientes-por-segmento"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Clientes por segmento</a><a href="#los-segmentos-ordenados-por-ingresos"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Los segmentos, ordenados por ingresos</a><a href="#c-mo-se-calcula"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Cómo se calcula</a><a href="#qu-no-dice-este-informe"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Qué no dice este informe</a><div class="sep"></div><h4>Informes del portfolio</h4><a class="" href="../Customer-Churn-Project/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Churn · Telco</a><a class="" href="../Customer-Sentiment-Analysis-Product-Improvement-Drivers/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Reseñas · Drivers</a><a class="" href="../ETL_Egatur_INE_Esp/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>EGATUR · Turismo (INE)</a><a class="" href="../Tech_GlobalStore_Retail_Analysis-Fabric/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Global Store · Retail</a><a class="" href="../Crypto_Medallion_Analytics/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Crypto · Medallion</a><a class="" href="../ETFbook-data-analytics-case-study/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>ETFbook · Flujos</a><a class="on" href="../Online-Retail-Business-Analysis/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Retail · RFM</a><a class="" href="../German_Credit_Scoring_Data/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>German Credit · Scoring</a><a class="" href="../AdTech-Fraud-Detection-Platform/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>AdTech · Fraude</a><a class="" href="../Olist_E-commerce-Microsoft-Fabric-Project/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>Olist · E-commerce</a><a class="" href="../etf-market-terminal/report.html"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>ETF Market Terminal</a><div class="sep"></div><a href="../../#proyectos"><span class="ic"><svg viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="2" stroke="#00b7c3"/><path d="M4 11V7M8 11V4.5M12 11V6" stroke="#54b948" stroke-width="1.8" stroke-linecap="round"/></svg></span>← Proyectos</a></nav>
+<div class="fab-status"><span>● Informe publicado</span><span>Retail · RFM</span><span class="sp"></span><span>Datos del repositorio · sin CDN</span></div><div class="w"><div class="fab-ribbon"><span class="on">Informe</span><span>Modelo</span><span>Datos</span><span class="tag">Work Hub · Fabric UI</span></div>
+<header><p class="eb">Retail · segmentación RFM</p><h1>Online Retail: ¿de quién depende la facturación?</h1><p class="pq">Cada cliente tiene recencia, frecuencia y valor monetario. La pregunta no es cuántos clientes hay, sino cuántos hacen falta para sostener el negocio: si una minoría concentra los ingresos, el plan de retención no puede tratarlos a todos igual.</p></header>
+<div class="k"><div><span>Clientes</span><b>4.338</b><em>con compras registradas</em></div><div><span>Ingresos</span><b>8.887.209 $</b><em>suma del valor por cliente</em></div><div><span>Ticket medio por cliente</span><b>2.048,69 $</b><em>media, no mediana</em></div><div><span>Segmentos</span><b>7</b><em>reglas RFM</em></div></div><div class='fl'><i>Banda de gasto</i><button data-v='todos' aria-pressed='True'>todos</button><button data-v='M1' aria-pressed='False'>M1</button><button data-v='M2' aria-pressed='False'>M2</button><button data-v='M3' aria-pressed='False'>M3</button><button data-v='M4' aria-pressed='False'>M4</button></div><section id="ingresos-por-segmento"><h2>Ingresos por segmento</h2><p class='s'>el filtro cambia la banda de gasto (M1 = menor, M4 = mayor)</p><div class='b' id='g-ing'></div></section>
+<section id="clientes-por-segmento"><h2>Clientes por segmento</h2><p class='s'>cuánta gente hay detrás de cada barra de ingresos</p><div class='b' id='g-cli'></div></section>
+<section id="los-segmentos-ordenados-por-ingresos"><h2>Los segmentos, ordenados por ingresos</h2><p class='s'>ticket medio = ingresos del segmento / clientes del segmento</p><table><thead><tr><th>Segmento</th><th>Clientes</th><th>Ingresos ($)</th><th>% ingresos</th><th>Ticket medio ($)</th></tr></thead><tbody><tr><td>Clientes Leales</td><td class='n'>1.050</td><td class='n'>6.380.981</td><td class='n'>71,8 %</td><td class='n'>6.077,12</td></tr><tr><td>Clientes en Riesgo</td><td class='n'>489</td><td class='n'>768.914</td><td class='n'>8,7 %</td><td class='n'>1.572,42</td></tr><tr><td>Potencial Leal</td><td class='n'>1.013</td><td class='n'>631.888</td><td class='n'>7,1 %</td><td class='n'>623,78</td></tr><tr><td>Otros</td><td class='n'>566</td><td class='n'>427.189</td><td class='n'>4,8 %</td><td class='n'>754,75</td></tr><tr><td>No se pueden perder</td><td class='n'>117</td><td class='n'>395.254</td><td class='n'>4,4 %</td><td class='n'>3.378,24</td></tr><tr><td>Durmiendo</td><td class='n'>1.015</td><td class='n'>261.113</td><td class='n'>2,9 %</td><td class='n'>257,25</td></tr><tr><td>Nuevos Clientes</td><td class='n'>88</td><td class='n'>21.871</td><td class='n'>0,2 %</td><td class='n'>248,53</td></tr></tbody></table></section>
+<section id="c-mo-se-calcula"><h2>Cómo se calcula</h2><p class="s">El modelo RFM vive en el notebook; aquí solo se agregan sus resultados.</p><ol><li>Cada cliente viene ya puntuado en R, F y M (1-4) por el notebook; el informe no recalcula el modelo.</li><li>Ingresos = suma de Monetary, que es el gasto histórico del cliente en el CSV.</li><li>El filtro actúa sobre el cuartil de gasto (M_Score), no sobre el segmento.</li><li>Ticket medio = ingresos del segmento / clientes del segmento, no el ticket de una compra.</li></ol></section>
+<section id="qu-no-dice-este-informe"><h2>Qué no dice este informe</h2><p class="s">Los cortes que este informe no puede sostener.</p><ul><li>El CSV no trae las líneas de pedido, así que no hay margen, devoluciones ni antigüedad real.</li><li>Los segmentos son reglas sobre cuartiles, no clústeres: dos clientes del mismo segmento pueden ser muy distintos.</li><li>Recency está en días desde la última compra en el corte del dataset, no en fecha de calendario.</li><li>No hay coste de adquisición: retener se ve barato porque solo se mide lo que ya se vendió.</li></ul></section>
+<footer>Generado por <code>src/report.py</code> a partir de <code>rfm_segmentation_final.csv</code>. Sin dependencias,
+sin CDN: cada cifra de esta página sale de los datos del repositorio.</footer>
+</div><script>const DATOS={"filas":[
+{"a":"M1","g":"ingresos","k":"Durmiendo","v":108759.69,"u":"$"},
+{"a":"M1","g":"clientes","k":"Durmiendo","v":651,"u":""},
+{"a":"M1","g":"ingresos","k":"Nuevos Clientes","v":10340.01,"u":"$"},
+{"a":"M1","g":"clientes","k":"Nuevos Clientes","v":60,"u":""},
+{"a":"M1","g":"ingresos","k":"Otros","v":27021.34,"u":"$"},
+{"a":"M1","g":"clientes","k":"Otros","v":127,"u":""},
+{"a":"M1","g":"ingresos","k":"Potencial Leal","v":47045.34,"u":"$"},
+{"a":"M1","g":"clientes","k":"Potencial Leal","v":247,"u":""},
+{"a":"M2","g":"ingresos","k":"Clientes Leales","v":5808.08,"u":"$"},
+{"a":"M2","g":"clientes","k":"Clientes Leales","v":11,"u":""},
+{"a":"M2","g":"ingresos","k":"Durmiendo","v":152352.97,"u":"$"},
+{"a":"M2","g":"clientes","k":"Durmiendo","v":364,"u":""},
+{"a":"M2","g":"ingresos","k":"Nuevos Clientes","v":11530.67,"u":"$"},
+{"a":"M2","g":"clientes","k":"Nuevos Clientes","v":28,"u":""},
+{"a":"M2","g":"ingresos","k":"Otros","v":152552.83,"u":"$"},
+{"a":"M2","g":"clientes","k":"Otros","v":312,"u":""},
+{"a":"M2","g":"ingresos","k":"Potencial Leal","v":178462.23,"u":"$"},
+{"a":"M2","g":"clientes","k":"Potencial Leal","v":369,"u":""},
+{"a":"M3","g":"ingresos","k":"Clientes Leales","v":243344.1,"u":"$"},
+{"a":"M3","g":"clientes","k":"Clientes Leales","v":199,"u":""},
+{"a":"M3","g":"ingresos","k":"Clientes en Riesgo","v":412914.14,"u":"$"},
+{"a":"M3","g":"clientes","k":"Clientes en Riesgo","v":392,"u":""},
+{"a":"M3","g":"ingresos","k":"Otros","v":93105.3,"u":"$"},
+{"a":"M3","g":"clientes","k":"Otros","v":96,"u":""},
+{"a":"M3","g":"ingresos","k":"Potencial Leal","v":406380.81,"u":"$"},
+{"a":"M3","g":"clientes","k":"Potencial Leal","v":397,"u":""},
+{"a":"M4","g":"ingresos","k":"Clientes Leales","v":6131828.71,"u":"$"},
+{"a":"M4","g":"clientes","k":"Clientes Leales","v":840,"u":""},
+{"a":"M4","g":"ingresos","k":"Clientes en Riesgo","v":355999.4,"u":"$"},
+{"a":"M4","g":"clientes","k":"Clientes en Riesgo","v":97,"u":""},
+{"a":"M4","g":"ingresos","k":"No se pueden perder","v":395253.67,"u":"$"},
+{"a":"M4","g":"clientes","k":"No se pueden perder","v":117,"u":""},
+{"a":"M4","g":"ingresos","k":"Otros","v":154509.6,"u":"$"},
+{"a":"M4","g":"clientes","k":"Otros","v":31,"u":""}
+],"graficos":[{"id":"ing","grupo":"ingresos","titulo":"Ingresos por segmento","subtitulo":"el filtro cambia la banda de gasto (M1 = menor, M4 = mayor)","unidad":"$"},{"id":"cli","grupo":"clientes","titulo":"Clientes por segmento","subtitulo":"cuánta gente hay detrás de cada barra de ingresos","unidad":""}]};const D=DATOS;let act='todos';
+const num=(v,u)=>{const n=Math.abs(v).toLocaleString('es-ES',{maximumFractionDigits:u==='%'?1:0});return (v<0?'-':'')+n+(u==='%'?' %':'')};
+function pinta(){D.graficos.forEach(g=>{const c=document.getElementById('g-'+g.id);
+const fs=D.filas.filter(f=>f.g===g.grupo&&(act==='todos'||f.a===act));
+if(!fs.length){c.innerHTML='<p class="s">Sin datos para este filtro.</p>';return}
+const o={};fs.forEach(f=>{o[f.k]=(o[f.k]||0)+f.v});
+const ks=(g.orden||Object.keys(o)).filter(k=>k in o),vs=ks.map(k=>o[k]);
+const max=Math.max(...vs.map(Math.abs),1),u=g.unidad||fs[0].u||'';
+c.innerHTML=ks.map((k,i)=>{const v=vs[i];
+return '<div class="f"><u>'+k+'</u><div class="p"><div class="'+(v<0?'neg':'')+'" style="width:'+Math.max(Math.abs(v)/max*100,.6)+'%"></div></div><s>'+num(v,u)+'</s></div>'}).join('')})}
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{act=b.dataset.v;
+document.querySelectorAll('button').forEach(o=>o.setAttribute('aria-pressed',o===b));pinta()}));
+pinta();</script></body></html>
