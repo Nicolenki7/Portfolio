@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RFM Customer Segmentation | Nicolas Zalazar</title>
+    <title>RFM Customer Segmentation | Nicolás Zalazar</title>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="caso.css?v=4">
     <style>
@@ -296,15 +296,15 @@
             <h2>00. Resumen en 30 segundos</h2>
             <div class="resumen__grid">
                 <div class="resumen__kpi"><b>4.338</b><span>clientes segmentados</span></div>
-                <div class="resumen__kpi"><b>1.050</b><span>clientes leales (24,3%)</span></div>
-                <div class="resumen__kpi"><b>1.015</b><span>dormidos (23,5%)</span></div>
+                <div class="resumen__kpi"><b>1.050</b><span>clientes leales (24,2 %)</span></div>
+                <div class="resumen__kpi"><b>1.015</b><span>dormidos (23,4 %)</span></div>
                 <div class="resumen__kpi"><b>7</b><span>segmentos accionables</span></div>
             </div>
             <p class="resumen__txt">
                 Segmentación RFM (Recencia, Frecuencia y Monto) sobre un año de transacciones de un retailer online:
                 cada cliente recibe un score del 1 al 4 en cada dimensión y cae en uno de siete segmentos con una acción
                 comercial asignada. Pandas para la limpieza y la recencia, SQLite para las agregaciones de frecuencia y gasto.
-                Las cifras de abajo salen del informe que lee el CSV del repositorio.
+                Ingresos históricos del CSV: 8.887.209 £ (libras esterlinas, GBP; UnitPrice del dataset UCI Online Retail viene en sterling, sin convertir a euros ni dólares), con ticket medio por cliente de 2.048,69 £. Las cifras de abajo salen del informe que lee el CSV del repositorio.
             </p>
 
             <div class="viz">
@@ -349,7 +349,7 @@
                 </svg>
                 <p class="viz__cap">
                     Recuento por segmento desde
-                    <a href="../informes/Online-Retail-Business-Analysis/report.html" target="_blank" rel="noopener">el informe del repo</a>.
+                    <a href="../informes/retail-rfm/report.html" target="_blank" rel="noopener">el informe del repo</a>.
                     Suma 4.338 clientes. Barra llena = 1.050, el segmento más grande.
                 </p>
             </div>
@@ -440,7 +440,7 @@ GROUP BY CustomerID<br>
 
             <div class="stats-grid">
                 <div class="stat-card">
-                    <div class="stat-value">4,338</div>
+                    <div class="stat-value">4.338</div>
                     <div class="stat-label">Clientes Analizados</div>
                 </div>
                 <div class="stat-card">
@@ -448,7 +448,7 @@ GROUP BY CustomerID<br>
                     <div class="stat-label">Segmentos</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-value">24.3%</div>
+                    <div class="stat-value">24,2 %</div>
                     <div class="stat-label">Clientes Leales</div>
                 </div>
             </div>
@@ -463,13 +463,8 @@ GROUP BY CustomerID<br>
                 </thead>
                 <tbody>
                     <tr>
-                        <td><span class="highlight">Campeones</span></td>
-                        <td>[4-5][4-5][4-5]</td>
-                        <td>Compran reciente, frecuentemente y gastan mucho</td>
-                    </tr>
-                    <tr>
                         <td><span class="highlight">Clientes Leales</span></td>
-                        <td>[3-5][3-5][2-5]</td>
+                        <td>[3-4][3-4][2-4]</td>
                         <td>Base sólida del negocio, engagement consistente</td>
                     </tr>
                     <tr>
@@ -479,18 +474,23 @@ GROUP BY CustomerID<br>
                     </tr>
                     <tr>
                         <td><span class="highlight">Nuevos Clientes</span></td>
-                        <td>[4-5][1-2][1-2]</td>
+                        <td>[4][1-2][1-2]</td>
                         <td>Primera compra reciente, necesitan nurturing</td>
                     </tr>
                     <tr>
                         <td><span class="highlight">Clientes en Riesgo</span></td>
-                        <td>[1-2][3-5][3-5]</td>
+                        <td>[1-2][3-4][3-4]</td>
                         <td>Valiosos pero sin compras recientes, requieren reactivación</td>
                     </tr>
                     <tr>
                         <td><span class="highlight">No se pueden perder</span></td>
-                        <td>[1-2][4-5][4-5]</td>
+                        <td>[1-2][4][4]</td>
                         <td>Alto valor histórico, inactivos recientemente - PRIORIDAD</td>
+                    </tr>
+                    <tr>
+                        <td><span class="highlight">Otros</span></td>
+                        <td>resto de combinaciones</td>
+                        <td>566 clientes (13,1 %) que no caen en las reglas anteriores</td>
                     </tr>
                     <tr>
                         <td><span class="highlight">Durmiendo</span></td>
@@ -509,12 +509,13 @@ GROUP BY CustomerID<br>
                 <div class="tech-card">
                     <h3>DISTRIBUCIÓN</h3>
                     <p style="font-size: 0.9rem;">
-                        <strong>Clientes Leales:</strong> 1,050 (24.3%)<br>
-                        <strong>Durmiendo:</strong> 1,015 (23.5%)<br>
-                        <strong>Potencial Leal:</strong> 1,013 (23.5%)<br>
-                        <strong>En Riesgo:</strong> 489 (11.3%)<br>
-                        <strong>No se pueden perder:</strong> 117 (2.7%)<br>
-                        <strong>Nuevos:</strong> 88 (2.0%)
+                        <strong>Clientes Leales:</strong> 1.050 (24,2 %)<br>
+                        <strong>Durmiendo:</strong> 1.015 (23,4 %)<br>
+                        <strong>Potencial Leal:</strong> 1.013 (23,4 %)<br>
+                        <strong>Otros:</strong> 566 (13,1 %)<br>
+                        <strong>En Riesgo:</strong> 489 (11,3 %)<br>
+                        <strong>No se pueden perder:</strong> 117 (2,7 %)<br>
+                        <strong>Nuevos:</strong> 88 (2,0 %)
                     </p>
                 </div>
                 <div class="tech-card">
@@ -544,7 +545,7 @@ df_rfm.to_csv('rfm_segmentation_final.csv', index=False)<br>
             
             <div class="metrics-grid">
                 <div class="metric-card">
-                    <div class="metric-value">4,338</div>
+                    <div class="metric-value">4.338</div>
                     <div class="metric-label">CLIENTES SEGMENTADOS</div>
                 </div>
                 <div class="metric-card">
@@ -552,11 +553,11 @@ df_rfm.to_csv('rfm_segmentation_final.csv', index=False)<br>
                     <div class="metric-label">SEGMENTOS ACCIONABLES</div>
                 </div>
                 <div class="metric-card">
-                    <div class="metric-value">24.3%</div>
+                    <div class="metric-value">24,2 %</div>
                     <div class="metric-label">CLIENTES LEALES</div>
                 </div>
                 <div class="metric-card">
-                    <div class="metric-value">2.7%</div>
+                    <div class="metric-value">2,7 %</div>
                     <div class="metric-label">ALTO VALOR EN RIESGO</div>
                 </div>
             </div>
@@ -565,32 +566,32 @@ df_rfm.to_csv('rfm_segmentation_final.csv', index=False)<br>
             <ul class="feature-list">
                 <li>
                     <div>
-                        <strong>Clientes Leales (24.3%):</strong> 1,050 clientes - Base sólida del negocio con engagement consistente
+                        <strong>Clientes Leales (24,2 %):</strong> 1.050 clientes - Base sólida del negocio con engagement consistente
                     </div>
                 </li>
                 <li>
                     <div>
-                        <strong>Durmiendo (23.5%):</strong> 1,015 clientes - Bajo engagement general, posible churn
+                        <strong>Durmiendo (23,4 %):</strong> 1.015 clientes - Bajo engagement general, posible churn
                     </div>
                 </li>
                 <li>
                     <div>
-                        <strong>Potencial Leal (23.5%):</strong> 1,013 clientes - Recientes con bajo gasto, oportunidad de upsell
+                        <strong>Potencial Leal (23,4 %):</strong> 1.013 clientes - Recientes con bajo gasto, oportunidad de upsell
                     </div>
                 </li>
                 <li>
                     <div>
-                        <strong>En Riesgo (11.3%):</strong> 489 clientes - Valiosos pero sin compras recientes
+                        <strong>En Riesgo (11,3 %):</strong> 489 clientes - Valiosos pero sin compras recientes
                     </div>
                 </li>
                 <li>
                     <div>
-                        <strong>No se pueden perder (2.7%):</strong> 117 clientes - PRIORIDAD MÁXIMA, alto valor histórico inactivo
+                        <strong>No se pueden perder (2,7 %):</strong> 117 clientes - PRIORIDAD MÁXIMA, alto valor histórico inactivo
                     </div>
                 </li>
                 <li>
                     <div>
-                        <strong>Nuevos Clientes (2.0%):</strong> 88 clientes - Primera compra reciente, necesitan nurturing
+                        <strong>Nuevos Clientes (2,0 %):</strong> 88 clientes - Primera compra reciente, necesitan nurturing
                     </div>
                 </li>
             </ul>
@@ -599,7 +600,7 @@ df_rfm.to_csv('rfm_segmentation_final.csv', index=False)<br>
         <section class="content-section">
             <h2>04c. Key Learnings</h2>
             <ul class="feature-list">
-                <li><strong>El valor no es lineal:</strong> Un pequeño porcentaje de clientes (2.7% "No se pueden perder") puede representar una porción desproporcionada del revenue histórico.</li>
+                <li><strong>El valor no es lineal:</strong> Un pequeño porcentaje de clientes (2,7 % «No se pueden perder») puede representar una porción desproporcionada del revenue histórico.</li>
                 <li><strong>La recencia es el predictor más fuerte:</strong> Un cliente que no compra hace 90+ días tiene probabilidad drásticamente menor de volver, independientemente de su valor histórico.</li>
                 <li><strong>Segmentación accionable > Segmentación perfecta:</strong> 7 segmentos bien definidos son más útiles que 20 clusters estadísticamente perfectos pero incomprensibles para marketing.</li>
                 <li><strong>Python + SQL es un combo poderoso:</strong> Python para limpieza y recencia, SQL para agregaciones masivas de frecuencia y monetario.</li>
@@ -631,7 +632,7 @@ df_rfm.to_csv('rfm_segmentation_final.csv', index=False)<br>
         <div class="cta-box">
             <h2 style="border:none; margin-bottom: 20px;">¿Interesado en el código completo?</h2>
             <p>El notebook completo con todo el pipeline de análisis está disponible en mi repositorio de GitHub.</p>
-            <p style="margin-top:-8px;"><a href="../informes/Online-Retail-Business-Analysis/report.html" target="_blank" rel="noopener">Ver el informe con las cifras</a></p>
+            <p style="margin-top:-8px;"><a href="../informes/retail-rfm/report.html" target="_blank" rel="noopener">Ver el informe con las cifras</a></p>
             <br>
             <a href="https://github.com/Nicolenki7/Online-Retail-Business-Analysis" target="_blank" class="btn-live">
                 [ VER_EN_GITHUB ]
@@ -641,7 +642,7 @@ df_rfm.to_csv('rfm_segmentation_final.csv', index=False)<br>
     </div>
 
     <footer>
-        NICOLAS ZALAZAR // PROJECT_ID: RFM_RETAIL_2025 // 2025
+        NICOLÁS ZALAZAR // PROJECT_ID: RFM_RETAIL_2025 // 2025
     </footer>
 
 <footer class="hub-foot"><a href="https://work-hub-data-ops.pages.dev">← Work Hub · Data Ops</a> · DP-600 · Fabric como referencia histórica (sin despliegue actual) · BI/Data Engineering · <a href="mailto:zalazarn046@gmail.com">zalazarn046@gmail.com</a></footer></body>

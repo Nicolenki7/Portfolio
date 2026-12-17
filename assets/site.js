@@ -108,13 +108,14 @@
     dp600.type = "button";
     dp600.setAttribute("data-cert-dp600", "");
     dp600.setAttribute("aria-label", "Ampliar certificado DP-600");
-    dp600.innerHTML = '<img src="img/certs/dp-600.webp" alt="Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" loading="lazy" width="190" height="132"><span><i>Microsoft</i> DP-600</span>';
+    dp600.setAttribute("data-i18n-aria", "aria.dp600");
+    dp600.innerHTML = '<img src="img/certs/dp-600.webp" alt="Microsoft Certified: Fabric Data Engineer Associate (DP-600)" loading="lazy" width="190" height="132"><span><i>Microsoft</i> DP-600</span>';
     certs.insertBefore(dp600, certs.firstChild);
   }
   /* Recuento de credenciales: 15 + DP-600 = 16, en los dos idiomas. */
   var SUB16 = {
-    es: "Credenciales destacadas: DP-600, AI-900 y Google Data Analytics, dentro de dieciséis credenciales, más la formación en curso y dos diplomas de 2026. Clic en una credencial para ampliarla.",
-    en: "Featured credentials: DP-600, AI-900 and Google Data Analytics, among sixteen credentials, plus current studies and two 2026 diplomas. Click a credential to enlarge it."
+    es: "Credenciales destacadas: Microsoft Certified: Fabric Data Engineer Associate (DP-600, vigente hasta febrero de 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate, dentro de dieciséis credenciales, más la formación en curso y dos diplomas de 2026. Clic en una credencial para ampliarla.",
+    en: "Featured credentials: Microsoft Certified: Fabric Data Engineer Associate (DP-600, valid to February 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) and Google Data Analytics Professional Certificate, among sixteen credentials, plus current studies and two 2026 diplomas. Click a credential to enlarge it."
   };
   if (window.I18N) {
     Object.keys(SUB16).forEach(function (lang) {
@@ -134,7 +135,7 @@
       var img = c.querySelector("img");
       if (!modal || !img) return;
       modalImg.src = img.currentSrc || img.src;
-      modalImg.alt = img.alt || "Certificado ampliado";
+      modalImg.alt = img.alt || (document.documentElement.lang === "en" ? "Enlarged certificate" : "Certificado ampliado");
       modal.classList.add("is-open");
       modal.focus();
     });
@@ -200,7 +201,8 @@
     a.href = "https://colab.research.google.com/github/Nicolenki7/" + repo + "/blob/main/" + nb;
     a.target = "_blank";
     a.rel = "noopener";
-    a.title = "Abrir en Colab";
+    a.title = document.documentElement.lang === "en" ? "Open in Colab" : "Abrir en Colab";
+    a.setAttribute("data-i18n-title", "lk.colab");
     a.textContent = "Colab";
     a.appendChild(document.createTextNode(" ↗"));
     row.appendChild(a);
@@ -211,7 +213,8 @@
      proyecto tiene una página de caso en este sitio, el enlace se agrega acá:
      una lista repo -> página en vez de tocar la tarjeta en el HTML. */
   var CASO = {
-    "Tech_GlobalStore_Retail_Analysis-Fabric": "proyectos/globalstore.html"
+    "Tech_GlobalStore_Retail_Analysis-Fabric": "proyectos/globalstore.html",
+    "Crypto_Medallion_Analytics": "proyectos/crypto-medallion.html"
   };
   $$(".card").forEach(function (card) {
     var row = card.querySelector(".card__links");
@@ -243,6 +246,7 @@
     inv.setAttribute("data-inventario", "");
     inv.href = "proyectos/repositorios.html";
     inv.style.marginTop = "14px";
+    inv.setAttribute("data-i18n", "lk.inventory");
     inv.textContent = document.documentElement.lang === "en"
       ? "See the repository inventory in numbers →"
       : "Ver el inventario de repositorios, en números →";
@@ -258,22 +262,22 @@
 
   /* ---------- 12b. galería de informes ---------- */
   /* Una sola lista manda: repositorio -> claves de texto en los diccionarios.
-     Se pinta desde acá para que añadir el informe número doce sea una línea y
+     Se pinta desde acá para que añadir un informe más sea una línea y
      no una edición a mano de once enlaces. Todas las tarjetas apuntan a la
      página publicada en GitHub Pages, no al blob del repo (que muestra el
      HTML como código fuente). */
   var INFORMES = [
-    { repo: "Customer-Churn-Project", t: "rp1", s: "rp1s" },
-    { repo: "Customer-Sentiment-Analysis-Product-Improvement-Drivers", t: "rp2", s: "rp2s" },
-    { repo: "ETL_Egatur_INE_Esp", t: "rp3", s: "rp3s" },
-    { repo: "Tech_GlobalStore_Retail_Analysis-Fabric", t: "rp4", s: "rp4s" },
-    { repo: "Crypto_Medallion_Analytics", t: "rp5", s: "rp5s" },
-    { repo: "ETFbook-data-analytics-case-study", t: "rp6", s: "rp6s" },
-    { repo: "Online-Retail-Business-Analysis", t: "rp7", s: "rp7s" },
-    { repo: "German_Credit_Scoring_Data", t: "rp8", s: "rp8s" },
-    { repo: "AdTech-Fraud-Detection-Platform", t: "rp9", s: "rp9s" },
-    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", t: "rp10", s: "rp10s" },
-    { repo: "etf-market-terminal", t: "rp11", s: "rp11s" }
+    { repo: "Customer-Churn-Project", slug: "churn-telco", t: "rp1", s: "rp1s" },
+    { repo: "Customer-Sentiment-Analysis-Product-Improvement-Drivers", slug: "resenas-sentimiento", t: "rp2", s: "rp2s" },
+    { repo: "ETL_Egatur_INE_Esp", slug: "egatur-turismo", t: "rp3", s: "rp3s" },
+    { repo: "Tech_GlobalStore_Retail_Analysis-Fabric", slug: "global-store", t: "rp4", s: "rp4s" },
+    { repo: "Crypto_Medallion_Analytics", slug: "crypto-retornos", t: "rp5", s: "rp5s" },
+    { repo: "ETFbook-data-analytics-case-study", slug: "etfbook-flujos", t: "rp6", s: "rp6s" },
+    { repo: "Online-Retail-Business-Analysis", slug: "retail-rfm", t: "rp7", s: "rp7s" },
+    { repo: "German_Credit_Scoring_Data", slug: "german-credit", t: "rp8", s: "rp8s" },
+    { repo: "AdTech-Fraud-Detection-Platform", slug: "adtech-fraude", t: "rp9", s: "rp9s" },
+    { repo: "Olist_E-commerce-Microsoft-Fabric-Project", slug: "olist-ecommerce", t: "rp10", s: "rp10s" },
+    { repo: "etf-market-terminal", slug: "etf-terminal", t: "rp11", s: "rp11s" }
   ];
   var reports = $(".reports");
   if (reports) {
@@ -284,7 +288,7 @@
       var a = document.createElement("a");
       /* is-in directo: el observer del bloque 2 ya pasó y no vería estas. */
       a.className = "report reveal is-in";
-      a.href = "informes/" + it.repo + "/report.html";
+      a.href = "informes/" + it.slug + "/report.html";
       a.target = "_blank";
       a.rel = "noopener";
       var tb = document.createElement("b");
@@ -302,11 +306,22 @@
   /* ---------- 12c. informes de las tarjetas -> Pages ---------- */
   /* Los enlaces a docs/report.html en el blob abren código fuente. Se reescriben
      a la URL publicada, y se añade el enlace donde la tarjeta no lo tenía. */
+  var SLUG = {
+    "Customer-Churn-Project": "churn-telco",
+    "Customer-Sentiment-Analysis-Product-Improvement-Drivers": "resenas-sentimiento",
+    "ETL_Egatur_INE_Esp": "egatur-turismo",
+    "Tech_GlobalStore_Retail_Analysis-Fabric": "global-store",
+    "Crypto_Medallion_Analytics": "crypto-retornos",
+    "ETFbook-data-analytics-case-study": "etfbook-flujos",
+    "Online-Retail-Business-Analysis": "retail-rfm",
+    "German_Credit_Scoring_Data": "german-credit",
+    "AdTech-Fraud-Detection-Platform": "adtech-fraude",
+    "Olist_E-commerce-Microsoft-Fabric-Project": "olist-ecommerce",
+    "etf-market-terminal": "etf-terminal"
+  };
   $$('a[href*="/blob/main/docs/report.html"]').forEach(function (a) {
-    a.href = a.href.replace(
-      /^https:\/\/github\.com\/Nicolenki7\/([^\/]+)\/blob\/main\/docs\/report\.html$/,
-      "informes/$1/report.html"
-    );
+    var m = a.href.match(/^https:\/\/github\.com\/Nicolenki7\/([^\/]+)\/blob\/main\/docs\/report\.html$/);
+    if (m && SLUG[m[1]]) a.href = "informes/" + SLUG[m[1]] + "/report.html";
   });
   var REPORTS_EXTRA = {
     "AdTech-Fraud-Detection-Platform": 1,
@@ -325,11 +340,14 @@
       var ra = document.createElement("a");
       ra.className = "card__link";
       ra.setAttribute("data-report", "");
-      ra.setAttribute("data-i18n", "lk.report");
-      ra.href = "informes/" + seg + "/report.html";
+      ra.href = "informes/" + SLUG[seg] + "/report.html";
       ra.target = "_blank";
       ra.rel = "noopener";
-      ra.textContent = ((dict2 && dict2["lk.report"]) || "Informe") + " ↗";
+      var rsp = document.createElement("span");
+      rsp.setAttribute("data-i18n", "lk.report");
+      rsp.textContent = (dict2 && dict2["lk.report"]) || "Informe";
+      ra.appendChild(rsp);
+      ra.appendChild(document.createTextNode(" ↗"));
       row.insertBefore(ra, row.firstChild);
       break;
     }

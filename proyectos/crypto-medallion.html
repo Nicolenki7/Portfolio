@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crypto Analytics 2025 | Nicolas Zalazar</title>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <title>Crypto · Medallion — 100 monedas | Nicolás Zalazar</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBRains+Mono:wght@300;500;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="caso.css?v=4">
     <style>
         :root {
@@ -46,7 +46,7 @@
         nav a {
             color: var(--accent-color);
             text-decoration: none;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBRains Mono', monospace;
             font-size: 0.9rem;
         }
 
@@ -62,7 +62,7 @@
         }
 
         h1 {
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBRains Mono', monospace;
             font-size: 2.5rem;
             color: #fff;
             margin-bottom: 10px;
@@ -71,7 +71,7 @@
 
         .tagline {
             color: var(--accent-color);
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBRains Mono', monospace;
             font-weight: 500;
         }
 
@@ -88,7 +88,7 @@
         }
 
         h2 {
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBRains Mono', monospace;
             color: var(--accent-color);
             font-size: 1.4rem;
             border-bottom: 1px solid rgba(0, 242, 255, 0.3);
@@ -118,7 +118,7 @@
 
         .tech-card h3 {
             margin-top: 0;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBRains Mono', monospace;
             font-size: 1rem;
             color: #fff;
         }
@@ -144,7 +144,7 @@
             background: var(--accent-color);
             color: var(--bg-color);
             text-decoration: none;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBRains Mono', monospace;
             font-weight: bold;
             border-radius: 4px;
             transition: 0.3s;
@@ -159,7 +159,7 @@
             text-align: center;
             padding: 60px;
             opacity: 0.4;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: 'JetBRains Mono', monospace;
             font-size: 0.8rem;
         }
 
@@ -177,26 +177,27 @@
 
     <div class="container">
         <header>
-            <h1>Crypto Analytics 2025</h1>
-            <div class="tagline">DATA_ENGINEERING + MACHINE_LEARNING + BI</div>
+            <h1>Crypto · Medallion</h1>
+            <div class="tagline">DATA_ENGINEERING · MEDALLION · FABRIC HISTÓRICO (DP-600) · BI</div>
         </header>
 
         <section class="content-section" id="resumen">
             <h2>00. Resumen en 30 segundos</h2>
             <div class="resumen__grid">
                 <div class="resumen__kpi"><b>3</b><span>capas medallion: bronze, silver, gold</span></div>
-                <div class="resumen__kpi"><b>8</b><span>activos en el top de retorno</span></div>
-                <div class="resumen__kpi"><b>2.180</b><span>mejor retorno total del top</span></div>
-                <div class="resumen__kpi"><b>0,9863</b><span>R² del modelo de regresión</span></div>
+                <div class="resumen__kpi"><b>100</b><span>monedas analizadas en la copia versionada</span></div>
+                <div class="resumen__kpi"><b>70</b><span>en negativo (29 suben, 1 plana)</span></div>
+                <div class="resumen__kpi"><b>−13,9 %</b><span>retorno mediano (medio +9,3 %, por un outlier)</span></div>
             </div>
             <p class="resumen__txt">
-                Pipeline construido originalmente en Microsoft Fabric (histórico, sin despliegue actual) que ingesta precios históricos, los refina en tres capas y los deja listos
-                para BI y para un modelo de regresión que proyecta el cierre mensual. Lo que sigue no es un mockup:
-                son las cifras que el informe del repositorio recalcula leyendo el CSV versionado.
+                Pipeline construido originalmente en Microsoft Fabric (referencia histórica: trial expirada, sin despliegue actual)
+                que refina los datos en tres capas y los deja listos para BI. Las cifras de esta página son las del
+                informe enlazado, calculadas sobre la copia versionada de 100 monedas: el mejor retorno es MemeCore
+                (+2.179,5 %), pero 70 de 100 cerraron en negativo y la mediana es −13,9 %.
             </p>
 
             <div class="viz">
-                <h3>Retorno total · top 8 activos</h3>
+                <h3>Retorno total (%) · top 8 de 100 monedas</h3>
                 <svg viewBox="0 0 740 280" role="img" aria-labelledby="cryptoTitulo">
                     <title id="cryptoTitulo">Retorno total por activo, ocho primeros valores ordenados de mayor a menor</title>
                     <defs>
@@ -205,71 +206,72 @@
                             <stop offset="1" stop-color="#00f2ff" stop-opacity=".35"/>
                         </linearGradient>
                     </defs>
-                    <g font-family="'JetBrains Mono',monospace" font-size="11.5" fill="#e0e0e0">
-                        <text x="0" y="23">memecore</text>
+                    <g font-family="'JetBRains Mono',monospace" font-size="11.5" fill="#e0e0e0">
+                        <text x="0" y="23">MemeCore</text>
                         <rect x="160" y="14" width="500" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="24" fill="#00f2ff">2.180</text>
+                        <text x="668" y="24" fill="#00f2ff">+2.179,5 %</text>
 
-                        <text x="0" y="57">zcash</text>
+                        <text x="0" y="57">Zcash</text>
                         <rect x="160" y="48" width="92" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="58" fill="#00f2ff">401,04</text>
+                        <text x="668" y="58" fill="#00f2ff">+401,0 %</text>
 
-                        <text x="0" y="91">hyperliquid</text>
+                        <text x="0" y="91">Hyperliquid</text>
                         <rect x="160" y="82" width="47" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="92" fill="#00f2ff">205,97</text>
+                        <text x="668" y="92" fill="#00f2ff">+206,0 %</text>
 
-                        <text x="0" y="125">rain</text>
+                        <text x="0" y="125">Rain</text>
                         <rect x="160" y="116" width="46" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="126" fill="#00f2ff">202,06</text>
+                        <text x="668" y="126" fill="#00f2ff">+202,1 %</text>
 
-                        <text x="0" y="159">whitebit</text>
+                        <text x="0" y="159">WhiteBIT Coin</text>
                         <rect x="160" y="150" width="38" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="160" fill="#00f2ff">166,16</text>
+                        <text x="668" y="160" fill="#00f2ff">+166,2 %</text>
 
-                        <text x="0" y="193">bitget-token</text>
+                        <text x="0" y="193">Bitget Token</text>
                         <rect x="160" y="184" width="28" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="194" fill="#00f2ff">123,80</text>
+                        <text x="668" y="194" fill="#00f2ff">+123,8 %</text>
 
-                        <text x="0" y="227">monero</text>
+                        <text x="0" y="227">Monero</text>
                         <rect x="160" y="218" width="24" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="228" fill="#00f2ff">103,22</text>
+                        <text x="668" y="228" fill="#00f2ff">+103,2 %</text>
 
-                        <text x="0" y="261">okb</text>
+                        <text x="0" y="261">OKB</text>
                         <rect x="160" y="252" width="15" height="13" rx="3" fill="url(#gCrypto)"/>
-                        <text x="668" y="262" fill="#00f2ff">67,11</text>
+                        <text x="668" y="262" fill="#00f2ff">+67,1 %</text>
                     </g>
                 </svg>
                 <p class="viz__cap">
-                    Ocho valores mayores de <code>total_return</code>, tal como salen del
-                    <a href="../informes/Crypto_Medallion_Analytics/report.html" target="_blank" rel="noopener">informe del repo</a>.
-                    Barra llena = 2.180, el máximo del conjunto.
+                    Ocho valores mayores de <code>total_return</code> (en %), tal como salen del
+                    <a href="../informes/crypto-retornos/report.html" target="_blank" rel="noopener">informe del repo</a>.
+                    Barra llena = +2.179,5 %, el máximo de las 100 monedas; la media (+9,3 %) y la mediana (−13,9 %) cuentan mercados distintos.
                 </p>
             </div>
 
             <div class="aviso">
-                <b>Ojo con este dataset.</b> El CSV principal del repositorio está vacío y el informe lo declara
-                en la primera línea: las cifras de arriba salen de la copia que el proyecto versiona aparte.
-                Preferí mostrarlo así antes que dibujar un gráfico bonito sobre un archivo que no tiene filas.
+                <b>Ojo con este dataset.</b> El CSV principal del repositorio está vacío y
+                <code>data/crypto_historical_365days.csv</code> también está vacío y no se usó: las cifras salen de
+                <code>data/crypto_yearly_performance - copia.csv</code>, que no trae fechas, así que el periodo no se
+                puede fechar ni atribuir a un año concreto. El informe lo declara en la primera línea.
             </div>
         </section>
 
-        <img src="../img/projects/crypto_cover.png" alt="Hero Image" class="hero-image">
+        <img src="../img/projects/crypto_cover.png" alt="Portada del proyecto Crypto Medallion" class="hero-image">
 
         <section class="content-section">
             <h2>01. El Problema: Ruido vs. Señal</h2>
             <p>
-                En los mercados financieros, el exceso de información suele ser el mayor enemigo de la rentabilidad. Este proyecto nació para responder una pregunta estratégica: <strong>¿Es posible validar la autenticidad de un movimiento de mercado antes de ejecutar una posición?</strong>
+                La pregunta del proyecto es de ingeniería de datos, no de recomendación de inversión: <strong>¿cómo se ordena un dataset de retornos en capas bronze, silver y gold para que el consumo en BI sea trazable, incluso cuando la fuente llega vacía?</strong>
             </p>
             <p>
-                Diseñé un ecosistema capaz de procesar datos históricos masivos, limpiarlos mediante ingeniería de precisión y proyectar resultados basados en evidencia estadística.
+                El resultado que sí se puede auditar es descriptivo: 100 monedas, 70 en negativo, mediana −13,9 % y un outlier (MemeCore, +2.179,5 %) que estira la escala y mueve la media a +9,3 %.
             </p>
         </section>
 
         <section class="content-section">
-            <h2>02. Ingeniería de Datos (Arquitectura Medallion)</h2>
-            <p>Utilicé <strong>Microsoft Fabric</strong> para orquestar un pipeline de datos resiliente, asegurando que la información fuera refinada progresivamente.</p>
+            <h2>02. Ingeniería de Datos (Arquitectura Medallion, Fabric histórico)</h2>
+            <p>Construí el pipeline originalmente en <strong>Microsoft Fabric</strong> (referencia histórica de la etapa DP-600: trial expirada, sin despliegue actual en Fabric) para refinar el dato por capas.</p>
             
-            <img src="../img/projects/pipeline.png" alt="Data Pipeline" class="step-img">
+            <img src="../img/projects/pipeline.png" alt="Pipeline medallion original en Microsoft Fabric (histórico)" class="step-img">
             
             <div class="tech-grid">
                 <div class="tech-card">
@@ -277,41 +279,45 @@
                     <p style="font-size: 0.9rem;">Ingesta híbrida mediante Dataflows Gen2 y PySpark. Captura de datos crudos sin alteración de integridad.</p>
                 </div>
                 <div class="tech-card">
+                    <h3>CAPA_SILVER</h3>
+                    <p style="font-size: 0.9rem;">Limpieza, tipado y validación de la copia versionada; aquí se detecta y se declara que el CSV principal y el histórico de 365 días están vacíos.</p>
+                </div>
+                <div class="tech-card">
                     <h3>CAPA_GOLD</h3>
                     <p style="font-size: 0.9rem;">Modelado semántico optimizado para BI y consumo de ML. Aquí el dato se convierte en valor de negocio.</p>
                 </div>
             </div>
 
-            <img src="../img/projects/modelosemantico_gold.png" alt="Modelo Semántico" class="step-img">
+            <img src="../img/projects/modelosemantico_gold.png" alt="Modelo semántico de la capa gold" class="step-img">
         </section>
 
         <section class="content-section">
             <h2>03. Inteligencia de Negocio y Validación</h2>
             <p>El análisis visual se estructuró en tres capas críticas: Estado del Mercado, Validación de Tendencias (Volumen vs. Precio) y Performance Histórico.</p>
             
-            <img src="../img/projects/crypto_dashboard_1.png" alt="Dashboard Page 1" class="step-img">
-            <img src="../img/projects/dashboard_final2.png" alt="Dashboard Page 2" class="step-img">
-            <img src="../img/projects/dashboard_final3.png" alt="Dashboard Page 3" class="step-img">
+            <img src="../img/projects/crypto_dashboard_1.png" alt="Dashboard crypto, página 1" class="step-img">
+            <img src="../img/projects/dashboard_final2.png" alt="Dashboard crypto, página 2" class="step-img">
+            <img src="../img/projects/dashboard_final3.png" alt="Dashboard crypto, página 3" class="step-img">
             
             <p>
-                <strong>Insight Clave:</strong> Al cruzar el volumen promedio con la volatilidad, logramos identificar anomalías donde el precio subía sin respaldo de liquidez, permitiendo al inversor evitar "trampas" de mercado.
+                <strong>Lectura honesta:</strong> el informe de retornos no cruza volumen ni liquidez, así que no sostiene conclusiones sobre trampas de mercado ni sobre qué comprar o vender. Lo que muestra es la asimetría: pocas subidas muy grandes frente a 70 de 100 monedas en negativo.
             </p>
         </section>
 
         <section class="content-section">
             <h2>04. Ciencia de Datos: Predicción</h2>
-            <p>Entrené un modelo de <strong>Regresión Lineal</strong> para proyectar el precio de cierre mensual. El resultado fue una convergencia estadística con un $R^2$ de 0.9863.</p>
+            <p>El repositorio incluye además un notebook de <strong>regresión lineal</strong> sobre el cierre mensual con un R² de 0,9863 en su propio ajuste. Esa métrica no forma parte del informe de retornos enlazado arriba, no se recalcula en esta página y, sin una partición de validación documentada aquí, no debe leerse como capacidad predictiva demostrada.</p>
             
-            <img src="../img/projects/machine_learning.png" alt="ML Analysis" class="step-img">
+            <img src="../img/projects/machine_learning.png" alt="Análisis del notebook de regresión" class="step-img">
 
             <p>
-                En el gráfico superior (Caso Bitcoin), se observa cómo la regresión "viaja" a través de las dimensiones de volatilidad y precio inicial para encontrar el punto de equilibrio. Esta herramienta transforma la especulación en un cálculo de probabilidades fundamentado.
+                Por eso el R² ya no es un KPI de esta página: el KPI auditable es el retorno de las 100 monedas de la copia, con sus avisos de calidad.
             </p>
         </section>
 
         <div class="cta-box">
-            <h2 style="border:none; margin-bottom: 20px;">¿Desea probar el simulador?</h2>
-            <p>He desplegado una versión interactiva del modelo en Streamlit para experimentación en tiempo real.</p>
+            <h2 style="border:none; margin-bottom: 20px;">¿Quieres ver el simulador del notebook?</h2>
+            <p>Versión interactiva en Streamlit del modelo del repositorio; no es el informe de retornos ni una recomendación de inversión.</p>
             <br>
             <a href="https://crypto-medallion-ml-app-mq3eccyg95sxpc7ytwgoiv.streamlit.app/" target="_blank" class="btn-live">
                 [ EJECUTAR_SIMULACIÓN_LIVE ]
@@ -321,7 +327,7 @@
     </div>
 
     <footer>
-        NICOLAS ZALAZAR // PROJECT_ID: CRYPTO_2025 // 2025
+        NICOLÁS ZALAZAR // PROJECT_ID: CRYPTO_MEDALLION // periodo sin fechar (la copia no trae fechas)
     </footer>
 
 <footer class="hub-foot"><a href="https://work-hub-data-ops.pages.dev">← Work Hub · Data Ops</a> · DP-600 · Fabric como referencia histórica (sin despliegue actual) · BI/Data Engineering · <a href="mailto:zalazarn046@gmail.com">zalazarn046@gmail.com</a></footer></body>

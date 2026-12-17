@@ -25,6 +25,25 @@
       if (v != null) el.innerHTML = v;
     });
 
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      var v = d[el.getAttribute("data-i18n-aria")];
+      if (v != null) el.setAttribute("aria-label", v);
+    });
+    document.querySelectorAll("[data-i18n-title]").forEach(function (el) {
+      var v = d[el.getAttribute("data-i18n-title")];
+      if (v != null) el.setAttribute("title", v);
+    });
+    if (d["meta.title"]) document.title = d["meta.title"];
+    var metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && d["meta.desc"]) metaDesc.setAttribute("content", d["meta.desc"]);
+    /* Botones de credencial numerados: aria-label y alt en el idioma activo. */
+    document.querySelectorAll(".cert:not([data-cert-dp600])").forEach(function (btn, idx) {
+      var n = idx + 1;
+      if (d["aria.cert"]) btn.setAttribute("aria-label", d["aria.cert"] + " " + n);
+      var img = btn.querySelector("img");
+      if (img && d["aria.certimg"]) img.alt = d["aria.certimg"] + " " + n;
+    });
+
     // el rotador guarda sus opciones en data-roles y lee la primera al cargar
     var rot = document.getElementById("rotator");
     if (rot && d["hero.roles"]) {

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Repositorios y arquitectura de datos | Nicolas Zalazar</title>
+<title>Repositorios y arquitectura de datos | Nicolás Zalazar</title>
 <meta name="description" content="Inventario de los repositorios públicos de Nicolás Zalazar: lenguaje principal, actividad por mes y arquitectura de datos, con los datos congelados en el propio repositorio.">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;500;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="caso.css?v=4">
@@ -40,7 +40,7 @@ footer{text-align:center;padding:50px;opacity:.4;font-family:'JetBrains Mono',mo
 <div class="container">
 <header>
   <h1>Repositorios</h1>
-  <div class="tagline">PYTHON · ARQUITECTURA_DE_DATOS · FABRIC · SNOWFLAKE · BIGQUERY</div>
+  <div class="tagline">PYTHON · ARQUITECTURA_DE_DATOS · FABRIC HISTÓRICO · SNOWFLAKE · BIGQUERY</div>
 </header>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00f2ff" stop-opacity=".85"/><stop offset="1" stop-color="#00a8c0" stop-opacity=".35"/></linearGradient></defs></svg>
@@ -78,7 +78,7 @@ footer{text-align:center;padding:50px;opacity:.4;font-family:'JetBrains Mono',mo
     <h3>Altas por mes</h3>
     <div id="g-mes"></div>
     <p class="viz__cap">Noviembre y diciembre de 2025 concentran <b><span data-kpi="pico">—</span></b> de
-    las altas: es el periodo en el que se armaron los casos de Fabric, Snowflake y la analítica de retail.</p>
+    las altas: es el periodo en el que se armaron los casos de Fabric (histórico), Snowflake y la analítica de retail.</p>
   </div>
 </section>
 
@@ -88,7 +88,7 @@ footer{text-align:center;padding:50px;opacity:.4;font-family:'JetBrains Mono',mo
     <h3>Topics de GitHub con dos o más apariciones</h3>
     <div id="g-topics"></div>
     <p class="viz__cap">Los topics los declara cada repositorio, no los infiero: ingeniería de datos,
-    Fabric y el stack de Python (pandas, PySpark, Streamlit) son el eje del trabajo. Los cinco repositorios archivados públicos
+    Fabric (referencia histórica DP-600) y el stack de Python (pandas, PySpark, Streamlit) son el eje del trabajo. Los cinco repositorios archivados públicos
     no declaran ninguno, y por eso no aparecen aquí.</p>
   </div>
 </section>
@@ -109,7 +109,7 @@ footer{text-align:center;padding:50px;opacity:.4;font-family:'JetBrains Mono',mo
         <text x="211" y="56" fill="#fff" text-anchor="middle" font-size="12">BRONZE</text>
         <text x="211" y="74" fill="#e0e0e0" opacity=".7" text-anchor="middle" font-size="9.5">crudo, sin tocar</text>
         <text x="211" y="104" fill="#00f2ff" text-anchor="middle" font-size="9">OneLake</text>
-        <text x="211" y="119" fill="#00f2ff" text-anchor="middle" font-size="9">S3 / GCS</text>
+        <text x="211" y="119" fill="#00f2ff" text-anchor="middle" font-size="9">Parquet / DuckDB</text>
         <rect x="296" y="30" width="126" height="104" rx="6" fill="#16161a" stroke="rgba(0,242,255,.3)"/>
         <text x="359" y="56" fill="#fff" text-anchor="middle" font-size="12">SILVER</text>
         <text x="359" y="74" fill="#e0e0e0" opacity=".7" text-anchor="middle" font-size="9.5">limpio y validado</text>
@@ -134,7 +134,7 @@ footer{text-align:center;padding:50px;opacity:.4;font-family:'JetBrains Mono',mo
   <table>
     <thead><tr><th>Motor</th><th>Repositorios</th><th>Trabajo que hace</th></tr></thead>
     <tbody>
-      <tr><td>Microsoft Fabric</td><td>Crypto_Medallion_Analytics · DataMesh_Fabric_Logistics · Tech_GlobalStore · Olist</td><td>Lakehouse, PySpark y panel en Power BI</td></tr>
+      <tr><td>Microsoft Fabric (histórico, trial expirada)</td><td>Crypto_Medallion_Analytics · DataMesh_Fabric_Logistics · Tech_GlobalStore · Olist</td><td>Lakehouse, PySpark y panel en Power BI</td></tr>
       <tr><td>Snowflake</td><td>AdTech-Fraud-Detection-Platform</td><td>Snowpark para el modelo y Streamlit como interfaz</td></tr>
       <tr><td>BigQuery</td><td>ETFbook-data-analytics-case-study</td><td>SQL analítico sobre datos de ETFs</td></tr>
       <tr><td>Local (DuckDB)</td><td>Tech_GlobalStore (port) · Portfolio</td><td>Reproducir el modelo sin licencia ni nube</td></tr>

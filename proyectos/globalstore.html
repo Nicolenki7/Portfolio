@@ -54,7 +54,7 @@
             <div class="resumen__kpi"><b>9.800</b><span>líneas de pedido en el CSV versionado</span></div>
             <div class="resumen__kpi"><b>4.922</b><span>pedidos distintos</span></div>
             <div class="resumen__kpi"><b>793</b><span>clientes</span></div>
-            <div class="resumen__kpi"><b>2,26 M</b><span>en ventas, 2015 a 2018</span></div>
+            <div class="resumen__kpi"><b>2.261.536,78 USD</b><span>en ventas, 2015 a 2018</span></div>
         </div>
         <p class="resumen__txt">
             Un CSV de pedidos planos convertido en esquema estrella: un hecho y cuatro dimensiones, siete controles
@@ -117,7 +117,7 @@
         <h2>02. El modelo: un hecho y cuatro dimensiones</h2>
         <div class="tech-grid">
             <div class="tech-card">
-                <h3>EN_FABRIC</h3>
+                <h3>EN_FABRIC_HISTÓRICO</h3>
                 <p>PySpark leyendo el CSV por URL raw, limpieza de nulos y duplicados, y modelo semántico con las medidas en DAX. El dashboard vive en el <code>.pbix</code> del repositorio.</p>
             </div>
             <div class="tech-card">
@@ -196,7 +196,7 @@
             <tr><td>Same Day</td><td class="n">538</td><td class="n">261</td><td class="n">125.219</td><td class="n">0,04</td></tr>
         </table>
         <p>
-            Seis de cada diez pedidos van por Standard Class y esperan cinco días. El ticket medio apenas se mueve
+            Seis de cada diez líneas de pedido (5.859 de 9.800) van por Standard Class y esperan cinco días. El ticket medio apenas se mueve
             entre modos (228,85 a 236,55), así que el envío no está segmentando por valor de compra. El retraso
             máximo del dataset es de 7 días y el mínimo de 0: ningún envío sale antes del pedido, que es uno de los
             controles que corre el port.
@@ -225,7 +225,7 @@
     <section class="content-section">
         <h2>06. El port abierto, verificado</h2>
         <p>
-            Como el entorno de Fabric ya no está disponible, el repositorio incluye la misma arquitectura en
+            Como el entorno de Fabric ya no está disponible (trial expirada, sin despliegue actual), el repositorio incluye la misma arquitectura en
             herramientas abiertas. Lo ejecuté sobre el CSV del repo antes de escribir esta página:
         </p>
         <p>
@@ -263,14 +263,14 @@
     <div class="cta-box">
         <h2 style="border:none;margin-bottom:18px;">Ver el trabajo completo</h2>
         <p>El informe, el cuaderno y el port abierto están en el repositorio, y se ejecutan sin instalar nada más que <code>duckdb</code>.</p>
-        <a class="btn-live" href="../informes/Tech_GlobalStore_Retail_Analysis-Fabric/report.html" target="_blank" rel="noopener">[ INFORME ]</a>
+        <a class="btn-live" href="../informes/global-store/report.html" target="_blank" rel="noopener">[ INFORME ]</a>
         <a class="btn-ghost" href="https://colab.research.google.com/github/Nicolenki7/Tech_GlobalStore_Retail_Analysis-Fabric/blob/main/notebooks/globalstore_retail_colab.ipynb" target="_blank" rel="noopener">[ COLAB ]</a>
         <a class="btn-ghost" href="https://github.com/Nicolenki7/Tech_GlobalStore_Retail_Analysis-Fabric" target="_blank" rel="noopener">[ REPOSITORIO ]</a>
     </div>
 </div>
 
 <footer>
-    NICOLAS ZALAZAR // PROJECT_ID: GLOBAL_STORE // 2026
+    NICOLÁS ZALAZAR // PROJECT_ID: GLOBAL_STORE // 2026
 </footer>
 
 <footer class="hub-foot"><a href="https://work-hub-data-ops.pages.dev">← Work Hub · Data Ops</a> · DP-600 · Fabric como referencia histórica (sin despliegue actual) · BI/Data Engineering · <a href="mailto:zalazarn046@gmail.com">zalazarn046@gmail.com</a></footer></body>

@@ -1,6 +1,6 @@
 # Portfolio — nicolenki7.github.io/Portfolio
 
-Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, presencial ≤30 km de Felanitx, disponibilidad inmediata). Credenciales destacadas: DP-600, AI-900 y Google Data Analytics.
+Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, presencial ≤30 km de Felanitx, disponibilidad inmediata). Credenciales destacadas: Microsoft Certified: Fabric Data Engineer Associate (DP-600, vigente hasta febrero de 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate. Residente en España, con autorización de trabajo en España.
 Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue y tarda alrededor de un minuto.
 
 - **En vivo:** https://nicolenki7.github.io/Portfolio/
@@ -17,7 +17,7 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
 | 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
 | 05 | `#informes` | Los once informes reproducibles, con enlace directo a cada uno. |
-| 06 | `#certificaciones` | Dieciséis credenciales en rejilla (la primera, Microsoft DP-600) y, debajo, la formación: UDDI, DP-600, AI-900, Google Data Analytics y los dos diplomas del SEPE 2026 con su código de verificación. |
+| 06 | `#certificaciones` | Dieciséis credenciales en rejilla (la primera, Microsoft DP-600) y, debajo, la formación: Bachelor en Informática en UDDI (Universidad Europea Online), en curso; Microsoft Certified: Fabric Data Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900), Google Data Analytics Professional Certificate y los dos diplomas del SEPE 2026 con su código de verificación. |
 | 07 | `#idiomas` | Español nativo, portugués C1, inglés B2 y francés B1. |
 | 08 | `#contacto` | Email (zalazarn046@gmail.com), Work Hub en Cloudflare, LinkedIn, GitHub, WhatsApp, Tableau Public y el acceso al CV. |
 
@@ -29,8 +29,8 @@ assets/
   base.css            variables, tipografía, layout
   components.css      tarjetas, navegación, botones, KPI
   hosp.css            bloque de hospitalidad y las reglas de orden de la sección 06
-  i18n-es.js          diccionario español (165 claves)
-  i18n-en.js          diccionario inglés (165 claves)
+  i18n-es.js          diccionario español (217 claves)
+  i18n-en.js          diccionario inglés (217 claves)
   i18n.js             aplica el idioma y recuerda la elección
   site.js             comportamiento: scroll, filtros, contadores, modal, Colab, tarjeta DP-600
 proyectos/            cuatro casos largos, con caso.css compartido
@@ -40,7 +40,6 @@ proyectos/            cuatro casos largos, con caso.css compartido
   online-retail-rfm.html
 docs/
   cv.html + cv.css    CV en hoja A4, pensado para imprimir
-  cv_ES_2026.pdf      PDF generado desde esa misma página
 img/certs/            imágenes de los diplomas
 img/projects/         capturas usadas en las páginas de caso
 assets/data/repos.csv inventario congelado de los repositorios públicos
@@ -54,20 +53,23 @@ Toda clave nueva tiene que existir en **los dos** diccionarios. Si falta en uno,
 
 ## Informes y cuadernos
 
-Los informes **no se generan en este repositorio**. Cada proyecto publica su propio `docs/report.html` a partir del CSV versionado en ese mismo repo, y este sitio solo enlaza:
+Once informes reproducibles (11 lógicos; las carpetas antiguas y `etf-market-terminal` son solo redirecciones a esos 11, no informes extra), publicados en este sitio bajo `informes/<slug>/report.html` (identidad Fabric UI, pestañas Informe/Modelo/Datos con destinos internos en los 11, y nota de Fabric histórico y stack declarado al pie). La home los enlaza desde la sección `#informes` y desde cada tarjeta; `assets/site.js` (bloques 12b/12c) mapea repositorio → slug. Las carpetas antiguas con nombre de repositorio (`informes/Customer-Churn-Project/`, etc.) son redirecciones a la versión slug, para que ningún enlace viejo caiga en una copia desactualizada.
 
-| Proyecto | Informe |
+| Informe | Ruta |
 | :-- | :-- |
-| Crypto · Arquitectura medallion | `Crypto_Medallion_Analytics/docs/report.html` |
-| Global Store · Retail | `Tech_GlobalStore_Retail_Analysis-Fabric/docs/report.html` |
-| Egatur · INE | `ETL_Egatur_INE_Esp/docs/report.html` |
-| Churn | `Customer-Churn-Project/docs/report.html` |
-| Reseñas · Drivers de mejora | `Customer-Sentiment-Analysis-Product-Improvement-Drivers/docs/report.html` |
-| ETFbook · Flujos | `ETFbook-data-analytics-case-study/docs/report.html` |
-| Retail · Segmentación RFM | `Online-Retail-Business-Analysis/docs/report.html` |
-| German Credit · Scoring | `German_Credit_Scoring_Data/docs/report.html` |
+| Churn · Telco | `informes/churn-telco/report.html` |
+| Reseñas · Sentimiento | `informes/resenas-sentimiento/report.html` |
+| EGATUR · Turismo | `informes/egatur-turismo/report.html` |
+| Global Store · Retail | `informes/global-store/report.html` |
+| Crypto · Retornos | `informes/crypto-retornos/report.html` |
+| ETFbook · Flujos | `informes/etfbook-flujos/report.html` |
+| Retail · RFM | `informes/retail-rfm/report.html` |
+| German Credit · Riesgo | `informes/german-credit/report.html` |
+| AdTech · Fraude (muestra sintética etiquetada) | `informes/adtech-fraude/report.html` |
+| Olist · E-commerce | `informes/olist-ecommerce/report.html` |
+| ETF Terminal · Riesgo | `informes/etf-terminal/report.html` |
 
-Cuatro proyectos no tienen informe y es deliberado: Data Mesh, AdTech y Olist se construyeron en Fabric y Snowflake sin dataset versionado, y ETF Market Terminal consulta una API en vivo. Publicar gráficos con datos que no están en el repo sería inventarlos.
+De los 13 proyectos, Energía-clima ES y Data Mesh no tienen informe en esta galería: su prueba interactiva vive en el Work Hub (Cloudflare), que suma 8 dashboards (6 proyectos con repositorio + Query templates + Mi stack).
 
 Los cuadernos se abren en Colab desde el propio repositorio, sin instalar nada. La lista de qué proyecto tiene cuaderno vive en `assets/site.js`, en la constante `COLAB`: para sumar uno nuevo alcanza con agregar una entrada ahí y el botón aparece en la tarjeta. La constante `CASO` funciona igual para enlazar una página de caso nueva desde su tarjeta.
 
@@ -77,9 +79,8 @@ Los cuadernos se abren en Colab desde el propio repositorio, sin instalar nada. 
 
 ## CV
 
-`docs/cv.html` y `docs/cv.css` forman una hoja A4 con reglas de impresión: se lee en el navegador y se guarda como PDF con `Ctrl+P`. `docs/cv_ES_2026.pdf` es el PDF generado desde esa misma página, así que el HTML y el PDF no pueden divergir.
+`docs/cv.html` y `docs/cv.css` forman una hoja A4 con reglas de impresión: se lee en el navegador y se guarda como PDF con `Ctrl+P`. No hay un PDF generado desde esa página en el repo.
 
-Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son versiones antiguas que ya no se enlazan desde el sitio.
 
 ## Dónde se toca cada cosa
 
@@ -108,4 +109,4 @@ Los archivos `cv_Es_Ult.pdf`, `cv_ENG_Ult.pdf` y `cv_PT_Ult_Remote.pdf` son vers
 - Query templates: https://work-hub-data-ops.pages.dev/query-templates/
 - Mi stack: https://work-hub-data-ops.pages.dev/mi-stack/
 
-BI/Data Engineering · DP-600 · AI-900 · Google Data Analytics · Felanitx · remoto España/UE · híbrido en Palma · presencial ≤30 km de Felanitx · disponibilidad inmediata · zalazarn046@gmail.com
+BI/Data Engineering · Microsoft Certified: Fabric Data Engineer Associate (DP-600) · Microsoft Certified: Azure AI Fundamentals (AI-900) · Google Data Analytics Professional Certificate · Felanitx · remoto España/UE · híbrido en Palma · presencial ≤30 km de Felanitx · disponibilidad inmediata · zalazarn046@gmail.com
