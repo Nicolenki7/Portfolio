@@ -1,0 +1,24 @@
+name: Final Portfolio 20261217
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descomprimir final
+        run: |
+          unzip -o portfolio-final-20261217.zip
+          rm -f portfolio-final-20261217.zip .github/workflows/final-20261217.yml
+          echo "Informes:"; ls -1 informes; ls -1 informes | wc -l
+          echo "Proyectos:"; ls -1 proyectos; ls -1 proyectos | wc -l
+          test -f informes/churn-telco/report.html && echo "churn report OK"
+      - name: Commit y push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Final: actualizar Portfolio con portfolio-final-20261217.zip"
+          git push
