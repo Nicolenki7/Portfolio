@@ -372,7 +372,7 @@
                 </div>
                 <div class="tech-card">
                     <h3>DAX_MEASURES</h3>
-                    <p>Medidas calculadas para KPIs de negocio: [Tiempo Promedio Entrega], [Tasa Incumbimiento SLA], [Total Envíos].</p>
+                    <p>Medidas calculadas para KPIs de negocio: [Tiempo Promedio Entrega], [Tasa Incumplimiento SLA], [Total Envíos].</p>
                 </div>
             </div>
         </section>
@@ -487,7 +487,7 @@ Tiempo Promedio Entrega =
 <span class="keyword">AVERAGE</span>(Logistica[FechaEntrega] - Logistica[FechaSalida])
 
 <span class="comment">// Tasa de Incumplimiento SLA (%)</span>
-Tasa Incumbimiento SLA = 
+Tasa Incumplimiento SLA = 
 <span class="keyword">DIVIDE</span>(
     <span class="function">CALCULATE</span>(
         <span class="function">COUNTROWS</span>(Logistica),

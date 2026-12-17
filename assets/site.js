@@ -109,13 +109,13 @@
     dp600.setAttribute("data-cert-dp600", "");
     dp600.setAttribute("aria-label", "Ampliar certificado DP-600");
     dp600.setAttribute("data-i18n-aria", "aria.dp600");
-    dp600.innerHTML = '<img src="img/certs/dp-600.webp" alt="Microsoft Certified: Fabric Data Engineer Associate (DP-600)" loading="lazy" width="190" height="132"><span><i>Microsoft</i> DP-600</span>';
+    dp600.innerHTML = '<img src="img/certs/dp-600.webp" alt="Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" loading="lazy" width="190" height="132"><span><i>Microsoft</i> DP-600</span>';
     certs.insertBefore(dp600, certs.firstChild);
   }
   /* Recuento de credenciales: 15 + DP-600 = 16, en los dos idiomas. */
   var SUB16 = {
-    es: "Credenciales destacadas: Microsoft Certified: Fabric Data Engineer Associate (DP-600, vigente hasta febrero de 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate, dentro de dieciséis credenciales, más la formación en curso y dos diplomas de 2026. Clic en una credencial para ampliarla.",
-    en: "Featured credentials: Microsoft Certified: Fabric Data Engineer Associate (DP-600, valid to February 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) and Google Data Analytics Professional Certificate, among sixteen credentials, plus current studies and two 2026 diplomas. Click a credential to enlarge it."
+    es: "Credenciales destacadas: Microsoft Certified: Fabric Analytics Engineer Associate (DP-600, vigente hasta febrero de 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate, dentro de dieciséis credenciales, más la formación en curso y dos diplomas de 2026. Clic en una credencial para ampliarla.",
+    en: "Featured credentials: Microsoft Certified: Fabric Analytics Engineer Associate (DP-600, valid to February 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) and Google Data Analytics Professional Certificate, among sixteen credentials, plus current studies and two 2026 diplomas. Click a credential to enlarge it."
   };
   if (window.I18N) {
     Object.keys(SUB16).forEach(function (lang) {

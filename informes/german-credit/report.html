@@ -79,7 +79,7 @@ sin CDN: cada cifra de esta página sale de los datos del repositorio.</footer>
 {"a":"todos","g":"plazo","k":"hasta 12 m","v":78.8,"u":"%"},
 {"a":"todos","g":"plazo","k":"13-36 m","v":67.7,"u":"%"},
 {"a":"todos","g":"plazo","k":"más de 36 m","v":48.3,"u":"%"}
-],"graficos":[{"id":"p","grupo":"proposito","titulo":"Buen pagador por propósito del crédito","subtitulo":"% de solicitudes devueltas según para qué se pidió","unidad":"%"},{"id":"e","grupo":"edad","titulo":"Buen pagador por tramo de edad","subtitulo":"los tres tramos del dataset alemán","unidad":"%"},{"id":"z","grupo":"plazo","titulo":"Buen pagador por plazo","subtitulo":"a más plazo, más exposición","unidad":"%"}]};const D=DATOS;let act='todos';
+],"graficos":[{"id":"p","grupo":"proposito","titulo":"Buen pagador por propósito del crédito","subtitulo":"% de solicitudes devueltas según para qué se pidió · los 10 propósitos, escala 0–100 %","unidad":"%"},{"id":"e","grupo":"edad","titulo":"Buen pagador por tramo de edad","subtitulo":"los tres tramos del dataset alemán","unidad":"%"},{"id":"z","grupo":"plazo","titulo":"Buen pagador por plazo","subtitulo":"a más plazo, más exposición · hasta 12 m: 359 solicitudes · 13–36 m: 554 · más de 36 m: 87 · escala 0–100 %","unidad":"%"}]};const D=DATOS;let act='todos';
 const num=(v,u)=>{const n=Math.abs(v).toLocaleString('es-ES',{maximumFractionDigits:u==='%'?1:0});return (v<0?'-':'')+n+(u==='%'?' %':'')};
 function pinta(){D.graficos.forEach(g=>{const c=document.getElementById('g-'+g.id);
 const fs=D.filas.filter(f=>f.g===g.grupo&&(act==='todos'||f.a===act));

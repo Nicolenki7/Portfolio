@@ -1,6 +1,6 @@
 # Portfolio — nicolenki7.github.io/Portfolio
 
-Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, híbrido en Palma, presencial ≤30 km de Felanitx, disponibilidad inmediata). Credenciales destacadas: Microsoft Certified: Fabric Data Engineer Associate (DP-600, vigente hasta febrero de 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate. Residente en España, con autorización de trabajo en España.
+Sitio estático del portfolio de Nicolás Zalazar, BI/Data Engineering en Felanitx, Mallorca (remoto España/UE, Palma solo híbrido, presencial ≤30 km de Felanitx, disponibilidad inmediata). Credenciales destacadas: Microsoft Certified: Fabric Analytics Engineer Associate (DP-600, vigente hasta febrero de 2028), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate. Residente en España, con autorización de trabajo en España.
 Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue y tarda alrededor de un minuto.
 
 - **En vivo:** https://nicolenki7.github.io/Portfolio/
@@ -17,7 +17,7 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
 | 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
 | 05 | `#informes` | Los once informes reproducibles, con enlace directo a cada uno. |
-| 06 | `#certificaciones` | Dieciséis credenciales en rejilla (la primera, Microsoft DP-600) y, debajo, la formación: Bachelor en Informática en UDDI (Universidad Europea Online), en curso; Microsoft Certified: Fabric Data Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900), Google Data Analytics Professional Certificate y los dos diplomas del SEPE 2026 con su código de verificación. |
+| 06 | `#certificaciones` | Dieciséis credenciales en rejilla (la primera, Microsoft DP-600) y, debajo, la formación: Bachelor en Informática en UDDI (Universidad Europea Online), en curso; Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900), Google Data Analytics Professional Certificate y los dos diplomas del SEPE 2026 con su código de verificación. |
 | 07 | `#idiomas` | Español nativo, portugués C1, inglés B2 y francés B1. |
 | 08 | `#contacto` | Email (zalazarn046@gmail.com), Work Hub en Cloudflare, LinkedIn, GitHub, WhatsApp, Tableau Public y el acceso al CV. |
 
@@ -29,8 +29,8 @@ assets/
   base.css            variables, tipografía, layout
   components.css      tarjetas, navegación, botones, KPI
   hosp.css            bloque de hospitalidad y las reglas de orden de la sección 06
-  i18n-es.js          diccionario español (217 claves)
-  i18n-en.js          diccionario inglés (217 claves)
+  i18n-es.js          diccionario español (218 claves)
+  i18n-en.js          diccionario inglés (218 claves)
   i18n.js             aplica el idioma y recuerda la elección
   site.js             comportamiento: scroll, filtros, contadores, modal, Colab, tarjeta DP-600
 proyectos/            cuatro casos largos, con caso.css compartido
@@ -109,4 +109,4 @@ Los cuadernos se abren en Colab desde el propio repositorio, sin instalar nada. 
 - Query templates: https://work-hub-data-ops.pages.dev/query-templates/
 - Mi stack: https://work-hub-data-ops.pages.dev/mi-stack/
 
-BI/Data Engineering · Microsoft Certified: Fabric Data Engineer Associate (DP-600) · Microsoft Certified: Azure AI Fundamentals (AI-900) · Google Data Analytics Professional Certificate · Felanitx · remoto España/UE · híbrido en Palma · presencial ≤30 km de Felanitx · disponibilidad inmediata · zalazarn046@gmail.com
+BI/Data Engineering · Microsoft Certified: Fabric Analytics Engineer Associate (DP-600) · Microsoft Certified: Azure AI Fundamentals (AI-900) · Google Data Analytics Professional Certificate · Felanitx · remoto España/UE · Palma solo híbrido · presencial ≤30 km de Felanitx · disponibilidad inmediata · zalazarn046@gmail.com
