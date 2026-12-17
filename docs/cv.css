@@ -117,4 +117,5 @@ section{break-inside:auto}
 .job,li,.cv-grid > div{break-inside:avoid;page-break-inside:avoid}
 
 /* la formación arranca en la segunda página */
-#proyectos{break-before:page;page-break-before:always;margin-top:0}
+.cv-note{font-size:8.4pt;color:var(--dim);margin-top:5px}
+@media print{.cv-links a[download]{display:none}}

@@ -159,8 +159,9 @@ window.I18N.en = {
   "ct.title": "Let's talk data",
   "ct.sub": "Based in Felanitx, Mallorca. Open to BI/Data Engineering and Analytics Engineer roles remotely (Spain/EU), Palma hybrid only (never on-site there), or on-site within 30 km of Felanitx (e.g. Manacor, Santanyí, Portocolom and Llucmajor), available immediately. Resident in Spain, authorised to work in Spain. Email me or open the Work Hub on Cloudflare.",
   "ct.cvtitle": "Résumé",
-  "ct.cvtext": "The CV is in HTML and in Spanish: read it here and print or save it as a PDF from the browser, always the latest version.",
-  "ct.cv1": "CV · read and print",
+  "ct.cvtext": "One-page CV in Spanish: read it here or download the PDF, always the latest audited version.",
+  "ct.cv1": "CV · read",
+  "ct.cv2": "Download CV (PDF)",
 
   "meta.title": "Nicolás Zalazar · BI/Data Engineering",
   "meta.desc": "BI/Data Engineering from Felanitx, Mallorca: remote (Spain/EU), Palma hybrid only or on-site within 30 km of Felanitx, available immediately. Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900) and Google Data Analytics Professional Certificate. 13 data projects, 11 reports, 15 active repositories out of 20 public, and an 8-dashboard Work Hub.",
