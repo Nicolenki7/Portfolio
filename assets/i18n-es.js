@@ -164,7 +164,7 @@ window.I18N.es = {
   "ct.cv2": "Descargar CV en PDF",
 
   "meta.title": "Nicolás Zalazar · BI/Data Engineering",
-  "meta.desc": "BI/Data Engineering desde Felanitx, Mallorca: remoto (España/UE), Palma solo híbrido o presencial ≤30 km de Felanitx, disponibilidad inmediata. Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate. 13 proyectos de datos, 11 informes, 15 repositorios activos de 20 públicos y Work Hub de 8 dashboards.",
+  "meta.desc": "BI/Data Engineering desde Felanitx, Mallorca: remoto (España/UE), Palma solo híbrido o presencial ≤30 km de Felanitx, disponibilidad inmediata. Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900) y Google Data Analytics Professional Certificate. Stack actual: DuckDB, Python, SQL, dbt-duckdb, n8n, Supabase y GitHub Actions. 13 proyectos de datos, 11 informes, 15 repositorios activos de 20 públicos y Work Hub de 8 dashboards.",
   "hub.cta": "Abrir Work Hub ↗", "hub.energia": "Energía-clima ES", "hub.mistack": "Mi stack",
   "term.declared": "* stack actual",
   "term.active": "activos · 11 con informe · 3 con CI",
@@ -179,7 +179,7 @@ window.I18N.es = {
   "li.star": "Esquema estrella", "li.logreg": "Regresión logística", "li.window": "SQL ventanas",
   "op.r1x": "Python + DuckDB + cron", "op.r2x": "Parquet + DuckDB",
   "op.r3x": "dbt-duckdb (Olist: 9 modelos, 17 tests) + Postgres / Supabase (stack actual)",
-  "op.r4x": "Airflow (en adopción)", "op.r5x": "Superset / Metabase", "op.r6x": "Tests de contrato + Great Expectations",
+  "op.r4x": "GitHub Actions + n8n (actual); Airflow en adopción", "op.r5x": "Superset / Metabase", "op.r6x": "Tests de contrato + Great Expectations",
   "lg.pt": "Portugués", "lg.c1": "C1 · Avanzado",
   "ct.hubsmall": "work-hub-data-ops.pages.dev · 8 dashboards: 6 con repo + Query templates + Mi stack",
   "ct.githubsmall": "Nicolenki7 · 13 proyectos · 15 activos · 20 públicos",

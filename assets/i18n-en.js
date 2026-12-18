@@ -164,7 +164,7 @@ window.I18N.en = {
   "ct.cv2": "Download CV (PDF)",
 
   "meta.title": "Nicolás Zalazar · BI/Data Engineering",
-  "meta.desc": "BI/Data Engineering from Felanitx, Mallorca: remote (Spain/EU), Palma hybrid only or on-site within 30 km of Felanitx, available immediately. Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900) and Google Data Analytics Professional Certificate. 13 data projects, 11 reports, 15 active repositories out of 20 public, and an 8-dashboard Work Hub.",
+  "meta.desc": "BI/Data Engineering from Felanitx, Mallorca: remote (Spain/EU), Palma hybrid only or on-site within 30 km of Felanitx, available immediately. Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900) and Google Data Analytics Professional Certificate. Current stack: DuckDB, Python, SQL, dbt-duckdb, n8n, Supabase and GitHub Actions. 13 data projects, 11 reports, 15 active repositories out of 20 public, and an 8-dashboard Work Hub.",
   "hub.cta": "Open Work Hub ↗", "hub.energia": "Energy-climate ES", "hub.mistack": "My stack",
   "term.declared": "* current stack",
   "term.active": "active · 11 with a report · 3 with CI",
@@ -179,7 +179,7 @@ window.I18N.en = {
   "li.star": "Star schema", "li.logreg": "Logistic regression", "li.window": "Window SQL",
   "op.r1x": "Python + DuckDB + cron", "op.r2x": "Parquet + DuckDB",
   "op.r3x": "dbt-duckdb (Olist: 9 models, 17 tests) + Postgres / Supabase (current stack)",
-  "op.r4x": "Airflow (being adopted)", "op.r5x": "Superset / Metabase", "op.r6x": "Contract tests + Great Expectations",
+  "op.r4x": "GitHub Actions + n8n (current); Airflow being adopted", "op.r5x": "Superset / Metabase", "op.r6x": "Contract tests + Great Expectations",
   "lg.pt": "Portuguese", "lg.c1": "C1 · Advanced",
   "ct.hubsmall": "work-hub-data-ops.pages.dev · 8 dashboards: 6 with a repo + Query templates + My stack",
   "ct.githubsmall": "Nicolenki7 · 13 projects · 15 active · 20 public",
