@@ -37,14 +37,14 @@ Felanitx, Mallorca, España · Residente en España, con autorización de trabaj
 **Perfil**
 
 Data Engineer con perfil híbrido de negocio y datos. Construyo pipelines y modelos que
-terminan en una decisión: ETL/ELT en Python y SQL, modelado dimensional y DuckDB para el stack abierto (dbt y Airflow en adopción), y Power BI para la capa de consumo. Vengo de Microsoft Fabric —donde
+terminan en una decisión: ETL/ELT en Python y SQL, modelado dimensional y DuckDB para el stack abierto (dbt-duckdb en Olist (9 modelos, 17 tests); Airflow en adopción), y Power BI para la capa de consumo. Vengo de Microsoft Fabric —donde
 hice arquitecturas Data Mesh, medallion y modelos semánticos en DAX— y hoy llevo lo mismo
 a herramientas que cualquiera puede clonar y ejecutar. Cursando el Bachelor en Informática
 en UDDI (grupo Universidad Europea).
 
 **Stack**
 
-- Datos: Python (Pandas, PySpark), SQL, DuckDB, Power Query M; dbt y Airflow en adopción
+- Datos: Python (Pandas, PySpark), SQL, DuckDB, Power Query M; dbt-duckdb en Olist (9 modelos, 17 tests); Airflow en adopción
 - Almacenamiento: Delta Lake, Parquet, esquema estrella, medallion
 - BI: Power BI (DAX, Power Query), Tableau, Looker Studio, Streamlit
 - Calidad: tests de contrato, validación QA/QC, GitHub Actions

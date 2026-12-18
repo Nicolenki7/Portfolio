@@ -27,7 +27,7 @@ window.I18N.en = {
   "kpi.langs": "languages",
 
   "stack.title": "What I build with, and what I'm adopting",
-  "stack.sub": "Current stack: DuckDB, Python, SQL and GitHub Actions. Microsoft Fabric, OneLake and Power BI are the historical reference from the DP-600 stage (trial expired, no current deployment), not today's stack. n8n and Supabase are part of my current stack; dbt and Airflow are being adopted — I am bringing them into projects and do not present them as production experience; in green, the open-source route.",
+  "stack.sub": "Current stack: DuckDB, Python, SQL and GitHub Actions. Microsoft Fabric, OneLake and Power BI are the historical reference from the DP-600 stage (trial expired, no current deployment), not today's stack. n8n and Supabase are part of my current stack; dbt-duckdb is live in the Olist project (9 models, 17 tests, reconciled to the cent); Airflow is being adopted; in green, the open-source route.",
   "stack.c1": "Data & ETL",
   "stack.c2": "Storage & modelling",
   "stack.c3": "BI & visualisation",
@@ -178,7 +178,7 @@ window.I18N.en = {
   "chip.contract": "Contract tests", "chip.llm": "LLM · review triage", "chip.onelake": "OneLake · historical",
   "li.star": "Star schema", "li.logreg": "Logistic regression", "li.window": "Window SQL",
   "op.r1x": "Python + DuckDB + cron", "op.r2x": "Parquet + DuckDB",
-  "op.r3x": "dbt (being adopted) + Postgres / Supabase (current stack)",
+  "op.r3x": "dbt-duckdb (Olist: 9 models, 17 tests) + Postgres / Supabase (current stack)",
   "op.r4x": "Airflow (being adopted)", "op.r5x": "Superset / Metabase", "op.r6x": "Contract tests + Great Expectations",
   "lg.pt": "Portuguese", "lg.c1": "C1 · Advanced",
   "ct.hubsmall": "work-hub-data-ops.pages.dev · 8 dashboards: 6 with a repo + Query templates + My stack",

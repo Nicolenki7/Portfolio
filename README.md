@@ -12,10 +12,10 @@ Se publica con GitHub Pages desde `main`: cada push a esa rama es un despliegue 
 | # | Ancla | Qué contiene |
 | :-- | :-- | :-- |
 | — | `#top` | Portada: titular, rotador de roles, una terminal con el resumen del perfil y cuatro KPIs (15 repositorios activos, 11 informes reproducibles, 3 pipelines con CI, 4 idiomas). |
-| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); n8n y Supabase forman parte del stack actual; dbt y Airflow figuran como en adopción, no como experiencia de producción. |
+| 01 | `#stack` | Stack de trabajo (SQL, Python, DAX, Power Query, Supabase…); n8n y Supabase forman parte del stack actual; dbt-duckdb está en Olist (9 modelos, 17 tests); Airflow en adopción. |
 | 02 | `#proyectos` | Trece proyectos de datos activos (de 15 repositorios activos; 20 públicos con 5 archivados), con trece tarjetas y filtros por categoría (ingeniería de datos, analítica, machine learning, finanzas, origen Fabric). Cada una enlaza al repo, al plan de ejecución y, cuando existe, al informe o al caso completo. Ocho incluyen además un botón **Colab**. |
 | 03 | `#hospitalidad` | La parte del perfil que viene de la hotelería: auditoría nocturna, front office, operación de hotel. |
-| 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt en adopción + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
+| 04 | `#abierto` | Tabla de equivalencias Fabric → stack abierto (OneLake por DuckDB, modelado con dbt-duckdb en Olist + Postgres/Supabase, orquestación con Airflow en adopción, etc.). |
 | 05 | `#informes` | Los once informes reproducibles, con enlace directo a cada uno. |
 | 06 | `#certificaciones` | Dieciséis credenciales en rejilla (la primera, Microsoft DP-600) y, debajo, la formación: Bachelor en Informática en UDDI (Universidad Europea Online), en curso; Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900), Google Data Analytics Professional Certificate y los dos diplomas del SEPE 2026 con su código de verificación. |
 | 07 | `#idiomas` | Español nativo, portugués C1, inglés B2 y francés B1. |

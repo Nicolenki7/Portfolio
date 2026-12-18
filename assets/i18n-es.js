@@ -27,7 +27,7 @@ window.I18N.es = {
   "kpi.langs": "idiomas",
 
   "stack.title": "Con qué construyo, y qué estoy adoptando",
-  "stack.sub": "Stack actual: DuckDB, Python, SQL y GitHub Actions. Microsoft Fabric, OneLake y Power BI son referencia histórica de la etapa DP-600 (trial expirada, sin despliegue actual), no el stack de hoy. n8n y Supabase forman parte de mi stack actual; dbt y Airflow están en adopción —los estoy incorporando en proyectos y no los presento como experiencia de producción—; en verde, la ruta abierta.",
+  "stack.sub": "Stack actual: DuckDB, Python, SQL y GitHub Actions. Microsoft Fabric, OneLake y Power BI son referencia histórica de la etapa DP-600 (trial expirada, sin despliegue actual), no el stack de hoy. n8n y Supabase forman parte de mi stack actual; dbt-duckdb ya está en el proyecto Olist (9 modelos, 17 tests, reconciliado al céntimo); Airflow está en adopción; en verde, la ruta abierta.",
   "stack.c1": "Datos & ETL",
   "stack.c2": "Almacenamiento & modelado",
   "stack.c3": "BI & visualización",
