@@ -1,0 +1,33 @@
+name: Descomprimir portfolio dbt actual v2 20261218
+on:
+  push:
+    paths:
+      - "portfolio-dbt-actual-v2-20261218.zip"
+permissions:
+  contents: write
+jobs:
+  descomprimir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descomprimir zip y limpiar
+        run: |
+          python3 - <<'PY'
+          import os, zipfile
+          z="portfolio-dbt-actual-v2-20261218.zip"
+          with zipfile.ZipFile(z) as f:
+              for n in f.namelist():
+                  if n.startswith("/") or ".." in n.split("/"):
+                      raise SystemExit(f"Ruta no segura en zip: {n}")
+              f.extractall(".")
+          os.remove(z)
+          os.remove(".github/workflows/descomprimir-portfolio-dbt-actual-v2-20261218.yml")
+          PY
+      - name: Commit del contenido descomprimido
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Desplegar portfolio dbt actual v2 desde zip"
+          git push
