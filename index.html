@@ -48,7 +48,7 @@
     <div class="hub-strip__main">
       <p class="hub-strip__eyebrow"><span aria-hidden="true"></span>work-hub · data-ops · cloudflare</p>
       <h2 data-i18n="hub.title">8 dashboards interactivos en un solo sistema</h2>
-      <p class="hub-strip__copy" data-i18n="hub.copy">La prueba en vivo: 8 dashboards curados = 6 proyectos con repositorio + Query templates y Mi stack (no son 8 repositorios: hay 13 proyectos de datos en 15 repos activos, 20 públicos en total). Lakehouse, pipeline, modelo semántico y código ETL en cada uno. Identidad Microsoft Fabric DP-600 como referencia histórica (trial expirada, sin despliegue actual); base actual open source con DuckDB, Python, SQL y GitHub Actions, más n8n y Supabase (stack actual).</p>
+      <p class="hub-strip__copy" data-i18n="hub.copy">La prueba en vivo: 8 dashboards curados = 6 proyectos con repositorio + Query templates y Mi stack (no son 8 repositorios: hay 13 proyectos de datos en 15 repos activos, 20 públicos en total). Lakehouse, pipeline, modelo semántico y código ETL en cada uno. Identidad Microsoft Fabric DP-600 como referencia histórica (trial expirada, sin despliegue actual); base actual open source con DuckDB, Python, SQL, dbt-duckdb, n8n, Supabase y GitHub Actions.</p>
     </div>
     <nav class="hub-strip__links" aria-label="Dashboards del Work Hub" data-i18n-aria="aria.hubnav">
       <a class="hub-strip__cta" href="https://work-hub-data-ops.pages.dev" target="_blank" rel="noopener" data-i18n="hub.cta">Abrir Work Hub ↗</a>
@@ -120,9 +120,9 @@
   <div class="marquee" aria-hidden="true">
     <div class="marquee__track">
       <div class="marquee__item">Python</div><div class="marquee__item">SQL</div><div class="marquee__item">DuckDB</div>
-      <div class="marquee__item">DAX</div><div class="marquee__item">Power Query</div><div class="marquee__item">PySpark</div><div class="marquee__item">dbt · <span data-i18n="chip.adopting">adoptando</span></div><div class="marquee__item">Airflow · <span data-i18n="chip.adopting">adoptando</span></div>
+      <div class="marquee__item">DAX</div><div class="marquee__item">Power Query</div><div class="marquee__item">PySpark</div><div class="marquee__item">dbt-duckdb · <span data-i18n="chip.current">actual</span></div><div class="marquee__item">Airflow · <span data-i18n="chip.adopting">adoptando</span></div>
       <div class="marquee__item">Snowflake</div><div class="marquee__item">Power BI</div><div class="marquee__item">Tableau</div>
-      <div class="marquee__item">Streamlit</div><div class="marquee__item">n8n · <span data-i18n="chip.declared">actual*</span></div><div class="marquee__item">Supabase · <span data-i18n="chip.declared">actual*</span></div><div class="marquee__item">GitHub Actions</div><div class="marquee__item">Git</div>
+      <div class="marquee__item">Streamlit</div><div class="marquee__item">n8n · <span data-i18n="chip.current">actual</span></div><div class="marquee__item">Supabase · <span data-i18n="chip.current">actual</span></div><div class="marquee__item">GitHub Actions</div><div class="marquee__item">Git</div>
       <div class="marquee__item">Delta Lake</div><div class="marquee__item">Pandas</div>
     </div>
   </div>
@@ -132,16 +132,16 @@
     <div class="section__head reveal">
       <span class="num" data-i18n="num.stack">01 — Stack</span>
       <h2 class="section__title" data-i18n="stack.title">Con qué construyo, y qué estoy adoptando</h2>
-      <p class="section__sub" data-i18n="stack.sub">Stack actual: DuckDB, Python, SQL y GitHub Actions. Microsoft Fabric, OneLake y Power BI son referencia histórica de la etapa DP-600 (trial expirada, sin despliegue actual), no el stack de hoy. n8n y Supabase forman parte de mi stack actual; dbt-duckdb ya está en el proyecto Olist (9 modelos, 17 tests, reconciliado al céntimo); Airflow está en adopción; en verde, la ruta abierta.</p>
+      <p class="section__sub" data-i18n="stack.sub">Stack actual: DuckDB, Python, SQL, dbt-duckdb, n8n, Supabase y GitHub Actions. Microsoft Fabric, OneLake y Power BI son referencia histórica de la etapa DP-600 (trial expirada, sin despliegue actual), no el stack de hoy. dbt-duckdb ya está en el proyecto Olist (9 modelos, 17 tests, reconciliado al céntimo); Airflow está en adopción; en verde, la ruta abierta.</p>
     </div>
     <div class="stack-grid">
       <div class="stack-card reveal"><h3 data-i18n="stack.c1">Datos &amp; ETL</h3><div class="chips">
         <span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">PySpark</span>
-        <span class="chip">Power Query M</span><span class="chip chip--oss">DuckDB</span><span class="chip chip--oss">dbt · <span data-i18n="chip.adopting">adoptando</span></span>
+        <span class="chip">Power Query M</span><span class="chip chip--oss">DuckDB</span><span class="chip chip--oss">dbt-duckdb · <span data-i18n="chip.current">actual</span></span>
       </div></div>
       <div class="stack-card reveal"><h3 data-i18n="stack.c2">Almacenamiento &amp; modelado</h3><div class="chips">
         <span class="chip">Delta Lake</span><span class="chip" data-i18n="chip.onelake">OneLake · histórico</span><span class="chip" data-i18n="chip.star">Esquema estrella</span>
-        <span class="chip">Medallion</span><span class="chip chip--oss">Parquet</span><span class="chip chip--oss">Postgres</span><span class="chip chip--oss">Supabase · <span data-i18n="chip.declared">actual*</span></span>
+        <span class="chip">Medallion</span><span class="chip chip--oss">Parquet</span><span class="chip chip--oss">Postgres</span><span class="chip chip--oss">Supabase · <span data-i18n="chip.current">actual</span></span>
       </div></div>
       <div class="stack-card reveal"><h3 data-i18n="stack.c3">BI &amp; visualización</h3><div class="chips">
         <span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span><span class="chip">Tableau</span><span class="chip">Streamlit</span>
@@ -152,7 +152,7 @@
         <span class="chip chip--oss">pytest</span><span class="chip chip--oss">Great Expectations</span>
       </div></div>
       <div class="stack-card reveal"><h3 data-i18n="stack.c5">Automatización &amp; IA</h3><div class="chips">
-        <span class="chip">n8n · <span data-i18n="chip.declared">actual*</span></span><span class="chip">APIs REST</span><span class="chip" data-i18n="chip.llm">LLM · triage de reseñas</span>
+        <span class="chip">n8n · <span data-i18n="chip.current">actual</span></span><span class="chip">APIs REST</span><span class="chip" data-i18n="chip.llm">LLM · triage de reseñas</span>
         <span class="chip chip--oss">Airflow · <span data-i18n="chip.adopting">adoptando</span></span>
       </div></div>
     </div>
@@ -364,7 +364,7 @@
         <tbody>
           <tr><td data-i18n="op.r1l">Ingesta</td><td data-i18n="op.r1o">Dataflows Gen2, Shortcuts</td><td class="oss" data-i18n="op.r1x">Python + DuckDB + cron</td></tr>
           <tr><td data-i18n="op.r2l">Almacenamiento</td><td data-i18n="op.r2o">OneLake, tablas Delta</td><td class="oss" data-i18n="op.r2x">Parquet + DuckDB</td></tr>
-          <tr><td data-i18n="op.r3l">Modelado</td><td data-i18n="op.r3o">Warehouse y modelo semántico</td><td class="oss" data-i18n="op.r3x">dbt (en adopción) + Postgres / Supabase </td></tr>
+          <tr><td data-i18n="op.r3l">Modelado</td><td data-i18n="op.r3o">Warehouse y modelo semántico</td><td class="oss" data-i18n="op.r3x">dbt-duckdb (Olist: 9 modelos, 17 tests) + Postgres / Supabase (stack actual)</td></tr>
           <tr><td data-i18n="op.r4l">Orquestación</td><td data-i18n="op.r4o">Pipelines de Fabric</td><td class="oss" data-i18n="op.r4x">Airflow (en adopción)</td></tr>
           <tr><td data-i18n="op.r5l">Visualización</td><td data-i18n="op.r5o">Power BI</td><td class="oss" data-i18n="op.r5x">Superset / Metabase</td></tr>
           <tr><td data-i18n="op.r6l">Calidad de datos</td><td data-i18n="op.r6o">Validación manual</td><td class="oss" data-i18n="op.r6x">Tests de contrato + Great Expectations</td></tr>

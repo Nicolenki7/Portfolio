@@ -10,7 +10,7 @@ window.I18N.en = {
   "nav.contact": "Contact",
 
   "hub.title": "8 interactive dashboards in a single system",
-  "hub.copy": "The live proof: 8 curated dashboards = 6 repository projects + Query templates and My stack (not 8 repositories: there are 13 data projects across 15 active repos, 20 public in total). Lakehouse, pipeline, semantic model and ETL code in each one. Microsoft Fabric DP-600 identity as a historical reference (trial expired, no current deployment); current open-source base with DuckDB, Python, SQL and GitHub Actions, plus n8n and Supabase (current stack).",
+  "hub.copy": "The live proof: 8 curated dashboards = 6 repository projects + Query templates and My stack (not 8 repositories: there are 13 data projects across 15 active repos, 20 public in total). Lakehouse, pipeline, semantic model and ETL code in each one. Microsoft Fabric DP-600 identity as a historical reference (trial expired, no current deployment); current open-source base with DuckDB, Python, SQL, dbt-duckdb, n8n, Supabase and GitHub Actions.",
   "hero.eyebrow": "Felanitx, Mallorca · remote Spain/EU · Palma hybrid only · on-site within 30 km of Felanitx · available immediately",
   "hero.roles": ["BI/Data Engineering", "Business analytics", "From Fabric to open source", "AI automation", "Informatics student · UDDI"],
   "hero.lead": "I build data pipelines and models that end in a decision. <strong>BI/Data Engineering</strong> with <strong>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Azure AI Fundamentals (AI-900) and the Google Data Analytics Professional Certificate</strong>. <strong>15 active repositories</strong>, <strong>11 reports generated from the dataset itself</strong> and <strong>3 pipelines with tests that run on their own</strong>. If it can't be reproduced, it doesn't count. I'm currently studying for a <strong>Bachelor in Informatics</strong> at UDDI (Universidad Europea Online), in progress.",
@@ -27,7 +27,7 @@ window.I18N.en = {
   "kpi.langs": "languages",
 
   "stack.title": "What I build with, and what I'm adopting",
-  "stack.sub": "Current stack: DuckDB, Python, SQL and GitHub Actions. Microsoft Fabric, OneLake and Power BI are the historical reference from the DP-600 stage (trial expired, no current deployment), not today's stack. n8n and Supabase are part of my current stack; dbt-duckdb is live in the Olist project (9 models, 17 tests, reconciled to the cent); Airflow is being adopted; in green, the open-source route.",
+  "stack.sub": "Current stack: DuckDB, Python, SQL, dbt-duckdb, n8n, Supabase and GitHub Actions. Microsoft Fabric, OneLake and Power BI are the historical reference from the DP-600 stage (trial expired, no current deployment), not today's stack. dbt-duckdb is live in the Olist project (9 models, 17 tests, reconciled to the cent); Airflow is being adopted; in green, the open-source route.",
   "stack.c1": "Data & ETL",
   "stack.c2": "Storage & modelling",
   "stack.c3": "BI & visualisation",
@@ -174,7 +174,7 @@ window.I18N.en = {
   "num.stack": "01 — Stack", "num.projects": "02 — Projects", "num.hosp": "03 — Hospitality",
   "num.open": "04 — Open-source route", "num.reports": "05 — Reports", "num.creds": "06 — Credentials",
   "num.langs": "07 — Languages", "num.contact": "08 — Contact",
-  "chip.adopting": "adopting", "chip.declared": "current*", "chip.star": "Star schema",
+  "chip.adopting": "adopting", "chip.current": "current", "chip.star": "Star schema",
   "chip.contract": "Contract tests", "chip.llm": "LLM · review triage", "chip.onelake": "OneLake · historical",
   "li.star": "Star schema", "li.logreg": "Logistic regression", "li.window": "Window SQL",
   "op.r1x": "Python + DuckDB + cron", "op.r2x": "Parquet + DuckDB",

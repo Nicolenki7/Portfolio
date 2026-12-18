@@ -53,7 +53,7 @@ Toda clave nueva tiene que existir en **los dos** diccionarios. Si falta en uno,
 
 ## Informes y cuadernos
 
-Once informes reproducibles (11 lógicos; las carpetas antiguas y `etf-market-terminal` son solo redirecciones a esos 11, no informes extra), publicados en este sitio bajo `informes/<slug>/report.html` (identidad Fabric UI, pestañas Informe/Modelo/Datos con destinos internos en los 11, y nota de Fabric histórico y stack declarado al pie). La home los enlaza desde la sección `#informes` y desde cada tarjeta; `assets/site.js` (bloques 12b/12c) mapea repositorio → slug. Las carpetas antiguas con nombre de repositorio (`informes/Customer-Churn-Project/`, etc.) son redirecciones a la versión slug, para que ningún enlace viejo caiga en una copia desactualizada.
+Once informes reproducibles (11 lógicos; las carpetas antiguas y `etf-market-terminal` son solo redirecciones a esos 11, no informes extra), publicados en este sitio bajo `informes/<slug>/report.html` (identidad Fabric UI, pestañas Informe/Modelo/Datos con destinos internos en los 11, y nota de Fabric histórico y stack actual al pie). La home los enlaza desde la sección `#informes` y desde cada tarjeta; `assets/site.js` (bloques 12b/12c) mapea repositorio → slug. Las carpetas antiguas con nombre de repositorio (`informes/Customer-Churn-Project/`, etc.) son redirecciones a la versión slug, para que ningún enlace viejo caiga en una copia desactualizada.
 
 | Informe | Ruta |
 | :-- | :-- |
